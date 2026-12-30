@@ -1,0 +1,2662 @@
+[
+  {
+    "district": "信義區",
+    "client_code": "C1381",
+    "name": "福華藥局",
+    "tax_id": "",
+    "contact_name": "孫藥師",
+    "phone": "02-2720-8527",
+    "fax": "",
+    "address": "台北市信義區吳興街281巷3號"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C1438",
+    "name": "臺北市私立宏儒文理短期補習班",
+    "tax_id": "42485195",
+    "contact_name": "羅主任",
+    "phone": "02-2377-1160",
+    "fax": "02-2377-2979",
+    "address": "台北市信義區基隆路2段39巷2號"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C1524",
+    "name": "私立天琪幼兒園",
+    "tax_id": "31937849",
+    "contact_name": "李園長",
+    "phone": "02-2723-3079",
+    "fax": "",
+    "address": "台北市信義區吳興街600巷83弄18號1樓"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C1661",
+    "name": "艾力美語(光復校)",
+    "tax_id": "10338066",
+    "contact_name": "林校務長",
+    "phone": "02-2763-7060",
+    "fax": "",
+    "address": "台北市信義區忠孝東路四段559巷1號"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C1663",
+    "name": "台北市私立凱諾語文短期補習班",
+    "tax_id": "14549444",
+    "contact_name": "遲馬茹",
+    "phone": "02-8780-0122",
+    "fax": "",
+    "address": "台北市信義區松勤路47號1樓"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C1916",
+    "name": "財團法人台北市教會聚會所",
+    "tax_id": "36521975",
+    "contact_name": "王立中",
+    "phone": "02-2757-5733",
+    "fax": "",
+    "address": "台北市信義區信義路4段460號5F-1"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C1985",
+    "name": "可可諾文理語文電腦短期補習班",
+    "tax_id": "29218626",
+    "contact_name": "遲主任",
+    "phone": "8780-0122",
+    "fax": "",
+    "address": "台北市信義區松平路30巷6弄5號1F"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C2215",
+    "name": "松山寺",
+    "tax_id": "",
+    "contact_name": "滿化法師",
+    "phone": "02-27384304",
+    "fax": "",
+    "address": "台北市信義區吳興街284巷17號之1"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C2403",
+    "name": "陳醫師診所",
+    "tax_id": "21002861",
+    "contact_name": "陳醫師",
+    "phone": "02-27670859",
+    "fax": "",
+    "address": "台北市信義區永吉路278巷57弄6號"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C2474",
+    "name": "聯華牙醫診所",
+    "tax_id": "15741951",
+    "contact_name": "張雅琴",
+    "phone": "0925-136-622",
+    "fax": "",
+    "address": "台北市信義區松隆路223號"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C2483",
+    "name": "達新牙醫診所",
+    "tax_id": "01023446",
+    "contact_name": "林小姐",
+    "phone": "27239144",
+    "fax": "",
+    "address": "台北市信義區忠孝東路五段480號3F之1"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C2532",
+    "name": "黃啟彰診所",
+    "tax_id": "77537894",
+    "contact_name": "黃啟彰",
+    "phone": "0955-533-956",
+    "fax": "",
+    "address": "台北市信義區松山路261之1號"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C2583",
+    "name": "王知行婦產科",
+    "tax_id": "73991817",
+    "contact_name": "劉小姐",
+    "phone": "02-27624962",
+    "fax": "",
+    "address": "台北市信義區永吉路308號"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C2618",
+    "name": "臺北市信義國民中學",
+    "tax_id": "",
+    "contact_name": "謝凱垣",
+    "phone": "02-27236771#525",
+    "fax": "",
+    "address": "台北市信義區松仁路158巷1號"
+  },
+  {
+    "district": "信義區",
+    "client_code": "C2624",
+    "name": "陽明中醫診所",
+    "tax_id": "76941777",
+    "contact_name": "顏醫生",
+    "phone": "02-27668696",
+    "fax": "",
+    "address": "台北市信義區永吉路30巷10號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C460",
+    "name": "富錸膠業有限公司",
+    "tax_id": "12653271",
+    "contact_name": "張先生",
+    "phone": "(02)25526969",
+    "fax": "(02)25597369",
+    "address": "台北市大同區太原路71號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C399",
+    "name": "老媽麵店",
+    "tax_id": "",
+    "contact_name": "謝先生",
+    "phone": "(02)25568444 / 0958-087087",
+    "fax": "",
+    "address": "台北市南京西路233巷16號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C386",
+    "name": "光利國際實業有限公司",
+    "tax_id": "28940840",
+    "contact_name": "盧光煒",
+    "phone": "(02)25521680",
+    "fax": "",
+    "address": "台北市南京西路462號1樓"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C379",
+    "name": "銘丰金屬有限公司",
+    "tax_id": "28489874",
+    "contact_name": "簡先生",
+    "phone": "(02)25585368",
+    "fax": "",
+    "address": "台北市太原路105號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C376",
+    "name": "達人車業有限公司",
+    "tax_id": "",
+    "contact_name": "林雅銘",
+    "phone": "(02)25521513",
+    "fax": "",
+    "address": "台北市環河北路一段63號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C375",
+    "name": "仁川國藥有限公司",
+    "tax_id": "",
+    "contact_name": "戴良輝",
+    "phone": "(02)25566169",
+    "fax": "",
+    "address": "台北市大同區西寧北路56號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C372",
+    "name": "聖恩素料食品股份有限公司",
+    "tax_id": "",
+    "contact_name": "許小姐",
+    "phone": "(02)25551210",
+    "fax": "",
+    "address": "台北市民生西路322號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C301",
+    "name": "重友企業有限公司",
+    "tax_id": "23164356",
+    "contact_name": "劉經理",
+    "phone": "(02)25551268",
+    "fax": "02-2558-0687",
+    "address": "台北市太原路85號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C283",
+    "name": "全店10元商店(大同店)",
+    "tax_id": "",
+    "contact_name": "吳信儀",
+    "phone": "(02)25987498",
+    "fax": "",
+    "address": "台北市大同區大龍街276號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C203",
+    "name": "元益蔘藥行",
+    "tax_id": "",
+    "contact_name": "簡太太",
+    "phone": "(02)25534468",
+    "fax": "",
+    "address": "台北市民生西路353號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C200",
+    "name": "原承有限公司",
+    "tax_id": "",
+    "contact_name": "陳先生",
+    "phone": "(02)25574678",
+    "fax": "",
+    "address": "台北市萬全街46號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C0026",
+    "name": "新方電器行有限公司",
+    "tax_id": "22899181",
+    "contact_name": "方先生",
+    "phone": "(02)25561090",
+    "fax": "",
+    "address": "台北市太原路65、67號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C0045",
+    "name": "北京禮品百貨行",
+    "tax_id": "73915543",
+    "contact_name": "許小姐",
+    "phone": "(02)25502237 / 0930-945195",
+    "fax": "(02)25521998",
+    "address": "台北市長安西路105號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C104",
+    "name": "白勝行衛生器材有限公司",
+    "tax_id": ",04501462",
+    "contact_name": "三姊",
+    "phone": "(02)25535345",
+    "fax": "",
+    "address": "台北市錦西街104號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C110,",
+    "name": "陳協發金紙行",
+    "tax_id": "",
+    "contact_name": "老闆娘",
+    "phone": "(02)25578361",
+    "fax": "",
+    "address": "台北市大同區民生西路163號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C111",
+    "name": "寶品山西麵食館",
+    "tax_id": "",
+    "contact_name": "賴先生",
+    "phone": "(02)25569490",
+    "fax": "",
+    "address": "台北市大同區民生西路306號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C112",
+    "name": "鴻發蔘藥行",
+    "tax_id": "",
+    "contact_name": "魏先生",
+    "phone": "(02)25598080",
+    "fax": "",
+    "address": "台北市大同區民生西路340號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C117",
+    "name": "全國布行有限公司",
+    "tax_id": "",
+    "contact_name": "侯先生",
+    "phone": "(02)25580131",
+    "fax": "",
+    "address": "台北市延平北路二段10號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C119",
+    "name": "衣麗流行服飾精品",
+    "tax_id": "",
+    "contact_name": "老闆",
+    "phone": "(02)25561089",
+    "fax": "",
+    "address": "台北市迪化街一段21號2樓2113室"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C120",
+    "name": "豪祥洋服公司",
+    "tax_id": "",
+    "contact_name": "謝華雄",
+    "phone": "(02)25591510",
+    "fax": "",
+    "address": "台北市迪化街一段21號一樓1209室"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C121",
+    "name": "寬展蔘藥行",
+    "tax_id": "",
+    "contact_name": "張先生",
+    "phone": "(02)25530972",
+    "fax": "",
+    "address": "台北市民生西路351號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C125",
+    "name": "鴻寬國際企業有限公司",
+    "tax_id": "",
+    "contact_name": "王維新",
+    "phone": "(02)25523271",
+    "fax": "",
+    "address": "台北市塔城街56號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C126",
+    "name": "永盛藥行有限公司",
+    "tax_id": "",
+    "contact_name": "戴銘和",
+    "phone": "(02)25568757",
+    "fax": "",
+    "address": "台北市迪化街一段85號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C127",
+    "name": "坤益有限公司",
+    "tax_id": "",
+    "contact_name": "呂茂松",
+    "phone": "(02)25564556",
+    "fax": "",
+    "address": "台北市迪化街一段81號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C130",
+    "name": "星福興業有限公司",
+    "tax_id": "70375043",
+    "contact_name": "周福財",
+    "phone": "(02)25567892",
+    "fax": "",
+    "address": "台北市西寧北路90之2號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C134",
+    "name": "克洛司布行",
+    "tax_id": "10354662",
+    "contact_name": "許盛欽",
+    "phone": "(02)25527168",
+    "fax": "",
+    "address": "台北市塔城街52號1樓"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C135",
+    "name": "朝祥裡布專業有限公司",
+    "tax_id": "13099841",
+    "contact_name": "林小姐",
+    "phone": "(02)25556333",
+    "fax": "",
+    "address": "台北市南京西路199號1樓"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C137",
+    "name": "經豐春商行",
+    "tax_id": "",
+    "contact_name": "郭先生",
+    "phone": "(02)25538116",
+    "fax": "",
+    "address": "台北市迪化街一段145號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C139",
+    "name": "美奇生技國際有限公司",
+    "tax_id": "",
+    "contact_name": "李董事長",
+    "phone": "(02)25566995",
+    "fax": "",
+    "address": "台北市大同區寧夏路18號1樓"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C140",
+    "name": "聯興布行",
+    "tax_id": "",
+    "contact_name": "吳寶桂",
+    "phone": "(02)25569665",
+    "fax": "",
+    "address": "台北市迪化街一段21號1193室"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C141",
+    "name": "德安貿易有限公司",
+    "tax_id": "",
+    "contact_name": "林國偉",
+    "phone": "(02)25584576",
+    "fax": "",
+    "address": "台北市大同區民生西路401號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C146",
+    "name": "信大蔘藥行",
+    "tax_id": "",
+    "contact_name": "黃信聰",
+    "phone": "(02)25585978",
+    "fax": "",
+    "address": "台北市民生西路352號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C148",
+    "name": "大宇服裝材料有限公司",
+    "tax_id": "25551953",
+    "contact_name": "郭先生",
+    "phone": "(02)25551953",
+    "fax": "",
+    "address": "台北市延平北路二段60巷6號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C166",
+    "name": "阿桐阿寶四神湯",
+    "tax_id": "",
+    "contact_name": "老闆娘",
+    "phone": "(0225576926",
+    "fax": "",
+    "address": "台北市民生西路151號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C170",
+    "name": "慈元食品有限公司",
+    "tax_id": "",
+    "contact_name": "劉一榮",
+    "phone": "(02)25539764",
+    "fax": "",
+    "address": "台北市民生西路383號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C199",
+    "name": "鑫旻實業有限公司",
+    "tax_id": "",
+    "contact_name": "李豐田",
+    "phone": "0936261456",
+    "fax": "",
+    "address": "台北市大同區承德路二段75巷22號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C164",
+    "name": "欣容布業有限公司",
+    "tax_id": "53358251",
+    "contact_name": "老闆娘",
+    "phone": "()25563500",
+    "fax": "",
+    "address": "台北市大同區南京西路277號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C1232",
+    "name": "錦勝水電",
+    "tax_id": "",
+    "contact_name": "林先生",
+    "phone": "02-2553-6065",
+    "fax": "",
+    "address": "台北市大同區延平北路二段144巷7號1樓"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C162",
+    "name": "漢達行有限公司",
+    "tax_id": "",
+    "contact_name": "朱俊光",
+    "phone": "(02)25589814",
+    "fax": "",
+    "address": "台北市西寧北路74之1號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C169",
+    "name": "日盛參藥行",
+    "tax_id": "",
+    "contact_name": "劉安擇",
+    "phone": "(02)25539345",
+    "fax": "",
+    "address": "台北市迪化街一段172之1號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C179",
+    "name": "大龍峒魚丸店",
+    "tax_id": "",
+    "contact_name": "陳信全",
+    "phone": "(02)25982109",
+    "fax": "",
+    "address": "台北市重慶北路三段294號1樓"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C1349",
+    "name": "住成資產管理有限公司",
+    "tax_id": "42616817",
+    "contact_name": "宋銘賢",
+    "phone": "02-2736-5777",
+    "fax": "02-2378-1044",
+    "address": "台北市大安區敦化南路2段267號8F-5"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C1667",
+    "name": "台灣基督教門諾會大同教會",
+    "tax_id": "31261275",
+    "contact_name": "林以夫",
+    "phone": "02-2596-0511",
+    "fax": "",
+    "address": "台北市大同區重慶北路三段223巷47號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C1710",
+    "name": "基督教真理文化傳播基金會",
+    "tax_id": "20097214",
+    "contact_name": "簡小姐",
+    "phone": "02-2585-5340",
+    "fax": "",
+    "address": "台北市大同區重慶北路3段199號11F"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C1957",
+    "name": "台灣基督教長老教會北門教會",
+    "tax_id": "76602869",
+    "contact_name": "陳牧師",
+    "phone": "02-2555-4483",
+    "fax": "",
+    "address": "台北市大同區長安西路78巷3弄5號1~4F"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C2006",
+    "name": "三省大藥局",
+    "tax_id": "07023513",
+    "contact_name": "洪老闆",
+    "phone": "02-2535-3540",
+    "fax": "",
+    "address": "台北市大同區民族西路303巷19號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C2291",
+    "name": "怡和泰本草有限公司",
+    "tax_id": "80185866",
+    "contact_name": "陳文典",
+    "phone": "2553-1123",
+    "fax": "2553-2435",
+    "address": "台北市大同區迪化街一段123號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C2299",
+    "name": "雪天星藥材有限公司",
+    "tax_id": "28453496",
+    "contact_name": "葉老闆",
+    "phone": "2556-9197",
+    "fax": "",
+    "address": "台北市大同區朝陽里南京西路344巷31號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C2437",
+    "name": "趙黎海診所",
+    "tax_id": "97991409",
+    "contact_name": "趙醫師",
+    "phone": "02-25862385",
+    "fax": "",
+    "address": "台北市大同區哈密街67號"
+  },
+  {
+    "district": "大同區",
+    "client_code": "C2606",
+    "name": "西悠飯店台北店",
+    "tax_id": "",
+    "contact_name": "宋主任",
+    "phone": "02-25585500",
+    "fax": "",
+    "address": "台北市大同區民生西路198號2樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C0032",
+    "name": "金興發股份有限公司",
+    "tax_id": "24431747",
+    "contact_name": "蕭先生",
+    "phone": "(02)77012588",
+    "fax": "",
+    "address": "台北市中山區民權西路53號8樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C0034",
+    "name": "金興發生活百貨(南西總店)",
+    "tax_id": "",
+    "contact_name": "周小姐",
+    "phone": "(02)21002966",
+    "fax": "",
+    "address": "台北市中山區南京西路5-1號1-3樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C0052",
+    "name": "大吉利生活百貨館(龍江店)",
+    "tax_id": "",
+    "contact_name": "詹偉成",
+    "phone": "(02)25175362",
+    "fax": "",
+    "address": "台北市中山區錦州街386號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C0097",
+    "name": "正強汽車有限公司",
+    "tax_id": "73872740",
+    "contact_name": "黃總經理",
+    "phone": "(02)25038212",
+    "fax": "",
+    "address": "台北市中山區濱江街182號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C103,",
+    "name": "幸福家百貨生活館(濱江店)",
+    "tax_id": "",
+    "contact_name": "陳先生",
+    "phone": "(02)25066185",
+    "fax": "",
+    "address": "台北市中山區民族東路410巷63號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C128",
+    "name": "凱利崴有限公司",
+    "tax_id": "",
+    "contact_name": "林敬堯",
+    "phone": "(02)25177172",
+    "fax": "",
+    "address": "台北市中山區濱江街343號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C132",
+    "name": "建攻實業有限公司",
+    "tax_id": "",
+    "contact_name": "林清田",
+    "phone": "(02)25166628",
+    "fax": "",
+    "address": "台北市中山區松江路525號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C679",
+    "name": "我的最愛餐飲",
+    "tax_id": "42641301",
+    "contact_name": "張店長",
+    "phone": "02-2515-1122",
+    "fax": "",
+    "address": "台北市中山區龍江路333號1樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C276",
+    "name": "長徠企業有限公司",
+    "tax_id": "16603935",
+    "contact_name": "",
+    "phone": "0975-570458",
+    "fax": "",
+    "address": "台北市復興北路2號6樓之3"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C0042",
+    "name": "康士得生活百貨館",
+    "tax_id": "25518241",
+    "contact_name": "林泳呈",
+    "phone": "(02)25311690 / 0932-604867",
+    "fax": "",
+    "address": "台北市長安東路一段23號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C0087",
+    "name": "下港 也羊肉專賣店",
+    "tax_id": "",
+    "contact_name": "老闆娘",
+    "phone": "(02)25367922 / 0919-955529",
+    "fax": "",
+    "address": "台北市天祥路18號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C101",
+    "name": "金仙魚丸總店",
+    "tax_id": "",
+    "contact_name": "老闆娘",
+    "phone": "(02)25028422",
+    "fax": "",
+    "address": "台北市龍江路342巷25號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C103",
+    "name": "幸福家百貨生活館(濱江店)",
+    "tax_id": "",
+    "contact_name": "陳先生",
+    "phone": "(02)25066185",
+    "fax": "",
+    "address": "台北市中山區民族東路410巷63號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C105",
+    "name": "昌吉汽車有限公司",
+    "tax_id": "",
+    "contact_name": "王鴻傑",
+    "phone": "(02)25171699",
+    "fax": "",
+    "address": "台北市濱江街350號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C115",
+    "name": "益興蔘藥行",
+    "tax_id": "77533454",
+    "contact_name": "李建明",
+    "phone": "(02)25561208",
+    "fax": "",
+    "address": "台北市民生西路394號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C116",
+    "name": "源記國藥有限公司",
+    "tax_id": "",
+    "contact_name": "呂先生",
+    "phone": "(02)25556737",
+    "fax": "",
+    "address": "台北市大同區民生西路332號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C118",
+    "name": "億昇布業公司",
+    "tax_id": "",
+    "contact_name": "李崇華",
+    "phone": "(02)25554466",
+    "fax": "",
+    "address": "台北市南京西路386號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C133",
+    "name": "益聖蔘藥行",
+    "tax_id": "",
+    "contact_name": "方欽永",
+    "phone": "(02)25559088",
+    "fax": "",
+    "address": "台北市民生西路326號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1023",
+    "name": "元迅國際有限公司",
+    "tax_id": "24576026",
+    "contact_name": "林培元",
+    "phone": "0938106055",
+    "fax": "",
+    "address": "台北市中山區南京東路3段189號4樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1057",
+    "name": "台灣鐵塔股份有限公司",
+    "tax_id": "04697368",
+    "contact_name": "周俊傑",
+    "phone": "02-25431111",
+    "fax": "02-25410605",
+    "address": "台北市長春路19號9樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C136",
+    "name": "新泰茂蔘藥行",
+    "tax_id": "",
+    "contact_name": "徐錦永",
+    "phone": "(02)25588181",
+    "fax": "",
+    "address": "台北市民生西路382號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1405",
+    "name": "私立翰賢文理技藝短期補習班",
+    "tax_id": "19329047",
+    "contact_name": "姚東元",
+    "phone": "02-2533-0696",
+    "fax": "02-2533-1158",
+    "address": "台北市中山區明水路397巷19弄24號1F"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1496",
+    "name": "開喜旅行社股份有限公司",
+    "tax_id": "89465902",
+    "contact_name": "項秋蕙副總",
+    "phone": "02-2541-6066",
+    "fax": "",
+    "address": "台北市中山區中吉里松江路152號10樓1014室"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1519",
+    "name": "華碩旅行社有限公司",
+    "tax_id": "28451244",
+    "contact_name": "潘總經理",
+    "phone": "02-2500-0103",
+    "fax": "02-2518-3293",
+    "address": "台北市中山區松江路２８３號４樓之２"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1529",
+    "name": "萬大旅行社股份有限公司",
+    "tax_id": "04560882",
+    "contact_name": "周嘉紜",
+    "phone": "02-2521-4846#551",
+    "fax": "02-2563-4015",
+    "address": "台北市中山區松江路152號10樓1015室"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1551",
+    "name": "鑽石大樓管理委員會",
+    "tax_id": "48948709",
+    "contact_name": "林恩斯",
+    "phone": "02-2562-6998",
+    "fax": "",
+    "address": "台北市中山區民生東路1段54號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1552",
+    "name": "忠倫保險經紀人(股)公司",
+    "tax_id": "53527171",
+    "contact_name": "林恩斯",
+    "phone": "02-2562-6998",
+    "fax": "",
+    "address": "台北市中山區民生東路1段54號12F"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1590",
+    "name": "行家旅行社股份有限公司",
+    "tax_id": "86127153",
+    "contact_name": "陳小姐",
+    "phone": "02-2515-9002",
+    "fax": "",
+    "address": "台北市中山區朱園里松江路２３號７樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1597",
+    "name": "宏振旅行社股份有限公司",
+    "tax_id": "12127849",
+    "contact_name": "吳總經理",
+    "phone": "02-25472828",
+    "fax": "",
+    "address": "台北市中山區長春路３２８號７樓之７"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1650",
+    "name": "毛英富律師事務所",
+    "tax_id": "76901917",
+    "contact_name": "毛英富",
+    "phone": "02-2514-8181",
+    "fax": "02-8712-3011",
+    "address": "台北市中山區長春路328號7F之6"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1685",
+    "name": "高雄銀行台北銀行",
+    "tax_id": "84897418",
+    "contact_name": "袁子涵",
+    "phone": "02-2563-0101#210",
+    "fax": "02-2537-7890",
+    "address": "台北市中山區松江路168號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1711",
+    "name": "民間公民與法治教育基金會",
+    "tax_id": "31800061",
+    "contact_name": "陳主任",
+    "phone": "02-2521-4258#23",
+    "fax": "",
+    "address": "台北市中山區松江路100巷4號5樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1712",
+    "name": "基督教台灣信義會大直真理堂",
+    "tax_id": "03731753",
+    "contact_name": "金幹事",
+    "phone": "02-8501-2364",
+    "fax": "",
+    "address": "台北市中山區敬業三路162巷109號1樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1713",
+    "name": "大直真理堂",
+    "tax_id": "03731753",
+    "contact_name": "金幹事",
+    "phone": "02-8501-1754",
+    "fax": "",
+    "address": "台北市中山區樂群二路142號2樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1758",
+    "name": "台灣基督長老教會長春教會",
+    "tax_id": "00981094",
+    "contact_name": "張牧師",
+    "phone": "02-2571-3671",
+    "fax": "",
+    "address": "台北市中山區松江路274號3樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1778",
+    "name": "財團法人基督教台北永約教會",
+    "tax_id": "18486259",
+    "contact_name": "沙謙寧",
+    "phone": "02-2517-2118",
+    "fax": "",
+    "address": "台北市中山區松江路101號8樓"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1857",
+    "name": "台灣住倉股份有限公司",
+    "tax_id": "23525865",
+    "contact_name": "林雅文",
+    "phone": "02-2511-3133",
+    "fax": "",
+    "address": "台北市中山區中山北路二段129號8樓之3"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C1874",
+    "name": "薛頓投資股份有限公司",
+    "tax_id": "54297351",
+    "contact_name": "魯懿珍",
+    "phone": "0933-902-355",
+    "fax": "",
+    "address": "台北市中山區長春路328號7樓之8"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C2226",
+    "name": "輝鴻航空貨運代理",
+    "tax_id": "04441211",
+    "contact_name": "陳小姐",
+    "phone": "2775-2073",
+    "fax": "",
+    "address": "台北市中山區復興北路58號4樓之2"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C2421",
+    "name": "中二牙醫診所",
+    "tax_id": "00979273",
+    "contact_name": "周醫師",
+    "phone": "02-25637402",
+    "fax": "",
+    "address": "台北市中山區中山北路二段84巷1號"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C2475",
+    "name": "宜陞中醫診所",
+    "tax_id": "26203965",
+    "contact_name": "吳院長",
+    "phone": "2545-1293",
+    "fax": "",
+    "address": "台北市中山區復興北路333號4樓-3"
+  },
+  {
+    "district": "中山區",
+    "client_code": "C2553",
+    "name": "美樺居家護理所",
+    "tax_id": "42552102",
+    "contact_name": "李小姐",
+    "phone": "2337-5123",
+    "fax": "",
+    "address": "台北市中正區重慶南路一段121號5樓之10"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C0071",
+    "name": "嘉美傢俱行",
+    "tax_id": "",
+    "contact_name": "翁先生",
+    "phone": "(02)28917697",
+    "fax": "",
+    "address": "台北市北投區中央南路一段151號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C0074",
+    "name": "華太傢俱行",
+    "tax_id": "",
+    "contact_name": "金先生",
+    "phone": "(02)28914290",
+    "fax": "",
+    "address": "台北市北投區中央南路一段164號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C0088",
+    "name": "成聯傢俱店",
+    "tax_id": "",
+    "contact_name": "老闆娘",
+    "phone": "(02)28956517",
+    "fax": "",
+    "address": "台北市北投區中央南路一段88號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C109",
+    "name": "達軒國際有限公司",
+    "tax_id": "27552188",
+    "contact_name": "劉先生",
+    "phone": "(02)28282650",
+    "fax": "",
+    "address": "台北市北投區自強街91號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C151",
+    "name": "全店10元商店(石牌店)",
+    "tax_id": "",
+    "contact_name": "吳信儀",
+    "phone": "(02)28264864",
+    "fax": "",
+    "address": "台北市北投區自強街136號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C191",
+    "name": "北投慈后宮",
+    "tax_id": "0 955568",
+    "contact_name": "陳總幹事",
+    "phone": "(02)28915323 / 0937-022568",
+    "fax": "",
+    "address": "台北市北投區清江路169號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C278",
+    "name": "寶城汽車",
+    "tax_id": "",
+    "contact_name": "林朝宗",
+    "phone": "(02)28251104",
+    "fax": "(02)28335583",
+    "address": "台北市北投區明德路135之2號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C282",
+    "name": "全店10元商店(北投店)",
+    "tax_id": "",
+    "contact_name": "吳信儀",
+    "phone": "(02)28219518",
+    "fax": "",
+    "address": "台北市北投區實踐街30號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C1477",
+    "name": "私立奧斯汀文理短期補習班",
+    "tax_id": "",
+    "contact_name": "主任",
+    "phone": "02-2822-3768",
+    "fax": "",
+    "address": "台北市北投區石牌路1段39巷134號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C1790",
+    "name": "中華基督教行道會北投教會",
+    "tax_id": "20089827",
+    "contact_name": "潘小姐",
+    "phone": "02-2891-6609",
+    "fax": "",
+    "address": "台北市北投區崇仁路一段17巷1號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C2081",
+    "name": "台北市私立賢暉老人長期照顧中心",
+    "tax_id": "14698534",
+    "contact_name": "蔡玉真",
+    "phone": "2876-1997",
+    "fax": "",
+    "address": "台北市北投區石牌路2段315巷34弄14號1樓"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C2232",
+    "name": "振興醫院",
+    "tax_id": "",
+    "contact_name": "余正男",
+    "phone": "2826-4400#8770",
+    "fax": "",
+    "address": "台北市北投區振興街45號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C2420",
+    "name": "杏華診所",
+    "tax_id": "92014375",
+    "contact_name": "王醫師",
+    "phone": "02-28585522",
+    "fax": "",
+    "address": "台北市北投區知行路218號1樓"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C2432",
+    "name": "陳珀勳診所",
+    "tax_id": "10346002",
+    "contact_name": "陳醫師",
+    "phone": "02-28206263",
+    "fax": "",
+    "address": "台北市北投區明德路85號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C2581",
+    "name": "妮妮藥局",
+    "tax_id": "10352518",
+    "contact_name": "洪志淳",
+    "phone": "02-28940110",
+    "fax": "",
+    "address": "台北市北投區中央南路一段187號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C2582",
+    "name": "洪志淳皮膚科",
+    "tax_id": "48881947",
+    "contact_name": "洪志淳",
+    "phone": "02-28940110",
+    "fax": "",
+    "address": "台北市北投區中央南路一段185號"
+  },
+  {
+    "district": "北投區",
+    "client_code": "C2627",
+    "name": "人德中醫診所",
+    "tax_id": "00960252",
+    "contact_name": "陳院長",
+    "phone": "02-2892-0649",
+    "fax": "",
+    "address": "台北市北投區中央南路一段179號"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C198",
+    "name": "桂望家工程有限公司",
+    "tax_id": "27770348",
+    "contact_name": "張明芬",
+    "phone": "0932127625",
+    "fax": "(02)86619664",
+    "address": "台北市指南路二段45巷9弄3號1樓"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1350",
+    "name": "漢傑企業有限公司",
+    "tax_id": "28945824",
+    "contact_name": "楊其威",
+    "phone": "02-2232-4287",
+    "fax": "02-2928-8598",
+    "address": "台北市文山區福興路95巷21號"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1464",
+    "name": "瑞齊文理補習班",
+    "tax_id": "31911377",
+    "contact_name": "李老師",
+    "phone": "02-2234-3479",
+    "fax": "",
+    "address": "台北市文山區興隆路四段113-3號"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1581",
+    "name": "莎士比亞英語短期補習班",
+    "tax_id": "13984600",
+    "contact_name": "洪老師",
+    "phone": "02-8661-7611",
+    "fax": "",
+    "address": "台北市文山區興隆路四段105巷42號2樓"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1605",
+    "name": "私立沙士比亞英語短期補習班",
+    "tax_id": "10370044",
+    "contact_name": "何老師",
+    "phone": "02-2930-5991",
+    "fax": "",
+    "address": "台北市文山區興隆路2段277號2F"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1634",
+    "name": "三意兒童課後照顧服務中心",
+    "tax_id": "48792298",
+    "contact_name": "蔡先生",
+    "phone": "02-2937-2270",
+    "fax": "",
+    "address": "台北市文山區興隆路四段105巷42號3樓"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1707",
+    "name": "佳芸文理短期補習班開元分班",
+    "tax_id": "31896452",
+    "contact_name": "周主任",
+    "phone": "02-2937-9942",
+    "fax": "02-2939-2653",
+    "address": "台北市文山區開元街46號1F"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1708",
+    "name": "台北市私立佳芸語文短期補習班",
+    "tax_id": "99026220",
+    "contact_name": "周主任",
+    "phone": "02-2937-9942",
+    "fax": "02-2939-2653",
+    "address": "台北市文山區開元街48號1F"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1800",
+    "name": "國立臺灣師範大學",
+    "tax_id": "03735202",
+    "contact_name": "廖淑美",
+    "phone": "0935-660-737",
+    "fax": "",
+    "address": "台北市文山區汀州路四段88號"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C1817",
+    "name": "木柵活石基督教會",
+    "tax_id": "97970447",
+    "contact_name": "吳傳道",
+    "phone": "02-2939-9784",
+    "fax": "",
+    "address": "台北市文山區指南路二段45巷24弄17號"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C2138",
+    "name": "門諾木柵教會",
+    "tax_id": "31261275",
+    "contact_name": "顏長老",
+    "phone": "02-2936-6714",
+    "fax": "",
+    "address": "台北市木新路三段232巷29號"
+  },
+  {
+    "district": "文山區",
+    "client_code": "C2385",
+    "name": "目欣眼科",
+    "tax_id": "20087932",
+    "contact_name": "郭小姐",
+    "phone": "02-29391900",
+    "fax": "",
+    "address": "台北市文山區木新路二段120號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C0037",
+    "name": "金興發生活百貨(台大店)",
+    "tax_id": "",
+    "contact_name": "王小姐",
+    "phone": "(02)23695390",
+    "fax": "",
+    "address": "台北市大安區羅斯福路四段1號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C0039",
+    "name": "金興發生活百貨(師大一店)",
+    "tax_id": "",
+    "contact_name": "黃小姐",
+    "phone": "(02)23631874",
+    "fax": "",
+    "address": "台北市大安區師大路39巷6號1-2樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C0040",
+    "name": "金興發生活百貨(師大二店)",
+    "tax_id": "",
+    "contact_name": "王小姐",
+    "phone": "(02)23622237",
+    "fax": "",
+    "address": "台北市大安區師大路39巷4號1-2樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C138",
+    "name": "聯美五金生活百貨(台北店)",
+    "tax_id": "",
+    "contact_name": "林小姐",
+    "phone": "(02)27028725",
+    "fax": "",
+    "address": "台北市大安區復興南路二段151巷6之1號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C631",
+    "name": "巽風數位工程有限公司",
+    "tax_id": "54162699",
+    "contact_name": "蔡耀祖",
+    "phone": "(02)27087885 / 0938-030193",
+    "fax": "(02)27087885",
+    "address": "台北市大安區四維路198巷38弄8號2樓之1"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C647",
+    "name": "晨華美髮工作室",
+    "tax_id": "",
+    "contact_name": "游名魚",
+    "phone": "(02)27556358 / 0937-021358",
+    "fax": "",
+    "address": "台北市大安區四維路198巷31弄12號1樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C648",
+    "name": "圓彩照相沖印行",
+    "tax_id": "25570787",
+    "contact_name": "李振銘",
+    "phone": "(02)27022978 / 0939-726062",
+    "fax": "",
+    "address": "台北市大安區四維路198巷31弄12號1樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C688",
+    "name": "可拉商行",
+    "tax_id": "25536326",
+    "contact_name": "陳別桃",
+    "phone": "(02)27014775",
+    "fax": "",
+    "address": "台北市大安區四維路198巷22號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C779",
+    "name": "優競升學管理中心",
+    "tax_id": "",
+    "contact_name": "陳小姐",
+    "phone": "02-33931060",
+    "fax": "",
+    "address": "台北市大安區杭州南路二段105號2樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C772",
+    "name": "周全文理",
+    "tax_id": "",
+    "contact_name": "周麗珠",
+    "phone": "0953-637766 / 0938-560000",
+    "fax": "",
+    "address": "台北市大安區和平東路一段266號2樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C690",
+    "name": "成功國宅31棟",
+    "tax_id": "",
+    "contact_name": "賴文良",
+    "phone": "0912-279552",
+    "fax": "",
+    "address": "台北市大安區和平東路三段1巷34號5樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C637",
+    "name": "偉克企業股份有限公司",
+    "tax_id": "18908434",
+    "contact_name": "張嘉宜",
+    "phone": "(02)27087480 / 0936-706176",
+    "fax": "(02)27542120",
+    "address": "台北市大安區信義路三段172號11樓之1"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C627",
+    "name": "台北市成功中央區管理委員會",
+    "tax_id": "18493441",
+    "contact_name": "彭總幹事",
+    "phone": "(02)27050780",
+    "fax": "(02)27065801",
+    "address": "台北市大安區和平東路二段311巷62號1樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C0054",
+    "name": "金興發生活百貨(通化店)",
+    "tax_id": "",
+    "contact_name": "黃課長",
+    "phone": "(02)77467152",
+    "fax": "",
+    "address": "台北市臨江街81號1-3樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C644",
+    "name": "成功國宅 34棟",
+    "tax_id": "",
+    "contact_name": "管委會",
+    "phone": "0912-083-499",
+    "fax": "",
+    "address": "成功國宅 34棟"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C887",
+    "name": "成功國宅27棟",
+    "tax_id": "",
+    "contact_name": "陳聰達",
+    "phone": "0912-355-481",
+    "fax": "2297-5641",
+    "address": "台北市和平東路二段311巷43弄13號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C965",
+    "name": "成功國宅25棟",
+    "tax_id": "",
+    "contact_name": "任春芬",
+    "phone": "0912-561-468",
+    "fax": "",
+    "address": "台北市和平東路二段311巷51號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C999",
+    "name": "成功國宅29棟",
+    "tax_id": "",
+    "contact_name": "陳主委",
+    "phone": "0978-815-635",
+    "fax": "",
+    "address": "台北市和平東路三段1巷26弄2號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1365",
+    "name": "靜園藥局",
+    "tax_id": "01739929",
+    "contact_name": "陳翠華",
+    "phone": "02-2733-6390",
+    "fax": "",
+    "address": "台北市大安區和平東路二段118巷57-1號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1390",
+    "name": "向安婦產科外科診所",
+    "tax_id": "04179560",
+    "contact_name": "葉麗華",
+    "phone": "02-2395-2633",
+    "fax": "02-2322-3018",
+    "address": "台北市大安區和平東路一段197號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1392",
+    "name": "臺北市私立同文館",
+    "tax_id": "48674779",
+    "contact_name": "鄭仁雨",
+    "phone": "02-2394-7563",
+    "fax": "",
+    "address": "台北市大安區信義路2段91號4F-4"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1404",
+    "name": "藝想天開",
+    "tax_id": "42368372",
+    "contact_name": "周麗珠",
+    "phone": "02-2363-6299",
+    "fax": "02-2363-6445",
+    "address": "台北市大安區和平東路一段266號2F"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1467",
+    "name": "臺北市私立長青幼兒園",
+    "tax_id": "30881847",
+    "contact_name": "劉老師",
+    "phone": "02-2732-7056",
+    "fax": "02-8732-5753",
+    "address": "台北市大安區虎嘯里12鄰基隆路二段232號1樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1530",
+    "name": "台灣土地銀行仁愛分行",
+    "tax_id": "30900339",
+    "contact_name": "張鄉里",
+    "phone": "02-2772-8282",
+    "fax": "",
+    "address": "台北市大安區仁愛路三段29號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1604",
+    "name": "諾頓國際投資事業股份有限公司",
+    "tax_id": "28464584",
+    "contact_name": "邱主任",
+    "phone": "02-2392-5551",
+    "fax": "",
+    "address": "台北市大安區福住里信義路２段２０８號６樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1613",
+    "name": "茱利亞音樂短期補習班",
+    "tax_id": "13985360",
+    "contact_name": "臧揚恩",
+    "phone": "02-2781-7727",
+    "fax": "",
+    "address": "臺北市大安區敦化南路一段270巷8、20號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1635",
+    "name": "師大書苑",
+    "tax_id": "",
+    "contact_name": "白先生",
+    "phone": "02-8369-5558",
+    "fax": "",
+    "address": "台北市大安區和平東路一段182-3號2樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1690",
+    "name": "立蒙國際教育有限公司",
+    "tax_id": "",
+    "contact_name": "胡先生",
+    "phone": "",
+    "fax": "",
+    "address": "台北市大安區仁愛路4段112巷7號2F"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1764",
+    "name": "協同會頌主堂",
+    "tax_id": "01053567",
+    "contact_name": "楊小姐",
+    "phone": "02-2738-5903",
+    "fax": "",
+    "address": "台北市大安區通化街162巷2號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1782",
+    "name": "致和證券股份有限公司",
+    "tax_id": "89390059",
+    "contact_name": "李佩凌",
+    "phone": "02-2709-0676",
+    "fax": "",
+    "address": "台北市大安區信義路四段96號2F"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1824",
+    "name": "私立皇家英語古亭分校補習班",
+    "tax_id": "24348261",
+    "contact_name": "余主任",
+    "phone": "02-2366-1010",
+    "fax": "",
+    "address": "台北市大安區羅斯福路三段37號5F"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C1922",
+    "name": "喬盟國際移民顧問公司",
+    "tax_id": "86317029",
+    "contact_name": "林小姐",
+    "phone": "02-8773-5338",
+    "fax": "",
+    "address": "台北市大安區忠孝東路四段183號9樓之7"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C2314",
+    "name": "中華民國喜悅之路靜坐協會",
+    "tax_id": "76914595",
+    "contact_name": "李政旺",
+    "phone": "2771-3559",
+    "fax": "",
+    "address": "台北市大安區忠孝東路四段295號8樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C2412",
+    "name": "艾所醫事檢驗所",
+    "tax_id": "31920349",
+    "contact_name": "黃金鳳",
+    "phone": "02-23634533",
+    "fax": "02-23622551",
+    "address": "台北市大安區和平東路二段42號6樓"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C2454",
+    "name": "華南銀行大安分行",
+    "tax_id": "30952407",
+    "contact_name": "林佑珊",
+    "phone": "02-2703-9851#204",
+    "fax": "2705-2895",
+    "address": "台北市大安區光復南路458號"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C2482",
+    "name": "全方位牙醫",
+    "tax_id": "20094912",
+    "contact_name": "蕭小姐",
+    "phone": "23696667",
+    "fax": "",
+    "address": "台北市大安區泰順街44巷2號3F之1"
+  },
+  {
+    "district": "大安區",
+    "client_code": "C2642",
+    "name": "台北市書香名邸",
+    "tax_id": "",
+    "contact_name": "許先生",
+    "phone": "0938-070038",
+    "fax": "",
+    "address": "台北市大安區和平東路二段151號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C0073",
+    "name": "泉豪水電材料行",
+    "tax_id": "",
+    "contact_name": "林先生",
+    "phone": "(02)28350569",
+    "fax": "",
+    "address": "台北市士林區德行東路178號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C0076",
+    "name": "鴻國專業汽車美容",
+    "tax_id": "",
+    "contact_name": "謝先生",
+    "phone": "(02)28813165",
+    "fax": "",
+    "address": "台北市士林區中正路435號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C0078",
+    "name": "盛雄衛生材料有限公司",
+    "tax_id": "",
+    "contact_name": "林先生",
+    "phone": "(02)28824229",
+    "fax": "",
+    "address": "台北市士林區中正路393號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C0098",
+    "name": "幸福家百貨生活館(天母店)",
+    "tax_id": "",
+    "contact_name": "林店長",
+    "phone": "(02)28719238",
+    "fax": "",
+    "address": "台北市士林區天母東路8巷34號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C150",
+    "name": "全店10元商店(士林店)",
+    "tax_id": "",
+    "contact_name": "吳信儀",
+    "phone": "(02)28806536",
+    "fax": "",
+    "address": "台北市士林區大東路66號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C163",
+    "name": "金仙魚丸店",
+    "tax_id": "",
+    "contact_name": "葛先生",
+    "phone": "(02)28753096",
+    "fax": "",
+    "address": "台北市士林區天母東路8巷27之7號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C194",
+    "name": "好實惠生活百貨",
+    "tax_id": "",
+    "contact_name": "簡佳惠",
+    "phone": "(02)28385122",
+    "fax": "",
+    "address": "台北市士林區忠義街24號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C252",
+    "name": "首都家電",
+    "tax_id": "",
+    "contact_name": "林文彬",
+    "phone": "0932-080194",
+    "fax": "",
+    "address": "台北市士林區菁山路101巷28號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C254",
+    "name": "宏達水電",
+    "tax_id": "",
+    "contact_name": "",
+    "phone": "0932-080194",
+    "fax": "",
+    "address": "台北市士林區菁山路101巷28號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C255",
+    "name": "弘新醫療器材有限公司",
+    "tax_id": "",
+    "contact_name": "",
+    "phone": "0971-22578",
+    "fax": "(02)83599103",
+    "address": "台北市士林區文昌路108號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C256",
+    "name": "水電阿漢",
+    "tax_id": "",
+    "contact_name": "何勇志",
+    "phone": "0932-080194",
+    "fax": "",
+    "address": "台北市士林區菁山路101巷28號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C1233",
+    "name": "美商優比速國際股份有限公司",
+    "tax_id": "",
+    "contact_name": "楊先生",
+    "phone": "02-2880-9370",
+    "fax": "02-2880-9488",
+    "address": "台北市士林區大南路361號2樓"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C1743",
+    "name": "台北市私立詠利文理珠算補習班",
+    "tax_id": "01062144",
+    "contact_name": "傅老師",
+    "phone": "02-2812-1999",
+    "fax": "",
+    "address": "台北市士林區延平北路5段214號1F"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C1744",
+    "name": "私立詠勝文理珠算短期補習班",
+    "tax_id": "97971229",
+    "contact_name": "周老師",
+    "phone": "02-2882-3993",
+    "fax": "",
+    "address": "台北市士林區前港街96號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C1497",
+    "name": "台北市私立凱西文理短期補習班",
+    "tax_id": "80905252",
+    "contact_name": "陳奕如",
+    "phone": "02-2836-9583",
+    "fax": "",
+    "address": "台北市士林區福志路76號1F"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C1504",
+    "name": "私立巧天才文理短期補習班",
+    "tax_id": "21756381",
+    "contact_name": "黃老師",
+    "phone": "02-2880-2380",
+    "fax": "",
+    "address": "台北市士林區福港街107巷18號2F及20號2F"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C1794",
+    "name": "北市私立梣儒文理短期補習班",
+    "tax_id": "15755032",
+    "contact_name": "沈瑞香",
+    "phone": "02-2831-0335",
+    "fax": "",
+    "address": "台北市士林區中正路320號2~3F"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C1948",
+    "name": "台灣創價學會-至善文化會館",
+    "tax_id": "",
+    "contact_name": "陳小姐",
+    "phone": "02-2888-1777",
+    "fax": "",
+    "address": "台北市士林區至善路2段250號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C1951",
+    "name": "博惠藥局",
+    "tax_id": "73872137",
+    "contact_name": "邱杰雄",
+    "phone": "02-2832-0379",
+    "fax": "",
+    "address": "台北市士林區華榮街16號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C2179",
+    "name": "有德堂大藥局",
+    "tax_id": "28318387",
+    "contact_name": "郭太太",
+    "phone": "02-2831-8387",
+    "fax": "",
+    "address": "台北市士林區中山北路六段227號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C2247",
+    "name": "台灣創價學會-至善服務中心",
+    "tax_id": "02-28837423",
+    "contact_name": "陳小姐",
+    "phone": "",
+    "fax": "",
+    "address": "台北市士林區至善路二段256巷9號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C2289",
+    "name": "新光醫院",
+    "tax_id": "",
+    "contact_name": "黃先生",
+    "phone": "0984-160-879",
+    "fax": "",
+    "address": "台北市士林區文昌路95號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C2346",
+    "name": "歐博語文文理短期補習班",
+    "tax_id": "",
+    "contact_name": "詹先生",
+    "phone": "02-28727367",
+    "fax": "",
+    "address": "台北市士林區中山北路六段776巷76號1樓"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C2394",
+    "name": "惠周診所",
+    "tax_id": "31010003",
+    "contact_name": "謝醫師",
+    "phone": "02-28812962",
+    "fax": "",
+    "address": "台北市士林區大北路96號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C2459",
+    "name": "許牙醫診所",
+    "tax_id": "13542730",
+    "contact_name": "許醫師",
+    "phone": "2836-8346",
+    "fax": "",
+    "address": "台北市士林區忠誠路一段57號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C2527",
+    "name": "漢醫堂中醫診所",
+    "tax_id": "99607818",
+    "contact_name": "黃院長",
+    "phone": "02-2882-7798",
+    "fax": "",
+    "address": "台北市士林區小北街7號"
+  },
+  {
+    "district": "士林區",
+    "client_code": "C2600",
+    "name": "百齡診所附設洗腎中心",
+    "tax_id": "",
+    "contact_name": "鄧護理長",
+    "phone": "02-28126892",
+    "fax": "",
+    "address": "台北市士林區重慶北路四段187號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C383",
+    "name": "台北市私立親子坊幼兒園",
+    "tax_id": "92020480",
+    "contact_name": "王永炘",
+    "phone": "(02)27612798",
+    "fax": "",
+    "address": "台北市松山區健康路325巷16號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C0066",
+    "name": "民權橋企業社",
+    "tax_id": "",
+    "contact_name": "楊先生",
+    "phone": "(02)27611312 / 0911-565656",
+    "fax": "",
+    "address": "台北市松山區民權東路五段21號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C129",
+    "name": "財團法人台北市永靜廟",
+    "tax_id": "0 0988189",
+    "contact_name": "葉董事長",
+    "phone": "(02)25416038 / 0938-185357",
+    "fax": "",
+    "address": "台北市錦西街9號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C156",
+    "name": "金樺眼鏡公司",
+    "tax_id": "",
+    "contact_name": "黃南馨",
+    "phone": "(02)27161885 / 0932-389696",
+    "fax": "",
+    "address": "台北市民權東路三段160巷17號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C1457",
+    "name": "私立龍辰美術語文短期補習班",
+    "tax_id": "99034376",
+    "contact_name": "梨主任",
+    "phone": "02-2769-7778",
+    "fax": "02-2769-0889",
+    "address": "台北市松山區民生東路五段69巷1弄8號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C1525",
+    "name": "私立正欣幼兒園",
+    "tax_id": "01015298",
+    "contact_name": "陳主任",
+    "phone": "02-2763-9957",
+    "fax": "",
+    "address": "台北市松山區光復北路165巷5號1樓"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C1657",
+    "name": "基督長老教會七星中會三一教會",
+    "tax_id": "25619682",
+    "contact_name": "徐先生",
+    "phone": "02-2769-6505",
+    "fax": "02-2763-2031",
+    "address": "台北市松山區三民路148號2F"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C1765",
+    "name": "財團中興工程科技研究發展基金會",
+    "tax_id": "",
+    "contact_name": "莊小姐",
+    "phone": "2577-3667#111",
+    "fax": "",
+    "address": "台北市松山區南京東路四段186號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C2043",
+    "name": "和散那基督教會城",
+    "tax_id": "48846581",
+    "contact_name": "馬明仁",
+    "phone": "02-2713-1202",
+    "fax": "",
+    "address": "台北市松山區民生東路三段135號5樓"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C2185",
+    "name": "台北市私立喜樂幼兒園",
+    "tax_id": "97975581",
+    "contact_name": "王永炘",
+    "phone": "02-2762-2872",
+    "fax": "",
+    "address": "台北市松山區健康路290-1號1F"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C2329",
+    "name": "聖予航空貨運代理有限公司",
+    "tax_id": "09419343",
+    "contact_name": "席佩莉",
+    "phone": "02-27198583",
+    "fax": "",
+    "address": "台北市復興北路179號4樓之1"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C2372",
+    "name": "福建六安堂松記蔘藥行",
+    "tax_id": "20733832",
+    "contact_name": "廖世琦",
+    "phone": "02-27674507",
+    "fax": "02-27632357",
+    "address": "台北市松山區饒河街179號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C2390",
+    "name": "馮子強診所",
+    "tax_id": "97988381",
+    "contact_name": "馮子強",
+    "phone": "02-87120622",
+    "fax": "",
+    "address": "台北市松山區民權路三段160巷7號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C2400",
+    "name": "林忠志診所",
+    "tax_id": "76942179",
+    "contact_name": "劉冬梅",
+    "phone": "02-27689577",
+    "fax": "",
+    "address": "台北市松山區南京東路五段291巷20弄3之3號"
+  },
+  {
+    "district": "松山區",
+    "client_code": "C2426",
+    "name": "政雄牙科",
+    "tax_id": "04148498",
+    "contact_name": "李醫師",
+    "phone": "02-27647144",
+    "fax": "",
+    "address": "台北市松山區民生東路五段243號"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C758",
+    "name": "悅客小舖",
+    "tax_id": "25599497",
+    "contact_name": "杜秀勤",
+    "phone": "2240-0160 / 0936-353-526",
+    "fax": "",
+    "address": "台北市內湖區內湖路一段372號"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C845",
+    "name": "德佳鋼鐵有限公司",
+    "tax_id": "21230794",
+    "contact_name": "劉姵妏",
+    "phone": "(02)2792-7155",
+    "fax": "(02)2792-7135",
+    "address": "台北市內湖區安康路147號"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C1369",
+    "name": "臺北市麥田幼兒園",
+    "tax_id": "31971212",
+    "contact_name": "黃園長",
+    "phone": "02-2794-5837",
+    "fax": "02-2794-5667",
+    "address": "台北市內湖區內湖路二段355巷19號1樓"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C1426",
+    "name": "銀髮族老人養護所",
+    "tax_id": "13981189",
+    "contact_name": "江佳杰",
+    "phone": "0921-110-252",
+    "fax": "02-2792-8077",
+    "address": "台北市內湖區成功路2段488號"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C1498",
+    "name": "私立凱西文理短期補習班麗山分班",
+    "tax_id": "26280337",
+    "contact_name": "陳奕如",
+    "phone": "02-2836-9583",
+    "fax": "",
+    "address": "台北市內湖區麗山街322號1F"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C1522",
+    "name": "鯨魚房屋",
+    "tax_id": "70503119",
+    "contact_name": "羅中慰",
+    "phone": "0958-885-388",
+    "fax": "",
+    "address": "台北市內湖區文德路20號2樓"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C1564",
+    "name": "陽光森林麗湖幼兒園",
+    "tax_id": "73719887",
+    "contact_name": "吳麗美",
+    "phone": "02-2799-7707",
+    "fax": "",
+    "address": "台北市內湖區內湖路二段103巷48號1樓"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C1927",
+    "name": "台灣創價學會-瑞光文化會館",
+    "tax_id": "",
+    "contact_name": "陳小姐",
+    "phone": "02-8792-0266",
+    "fax": "02-8792-0267",
+    "address": "台北市內湖區瑞光路26巷20弄25號2F"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C2001",
+    "name": "台北市私立童音老人長期照顧中心",
+    "tax_id": "",
+    "contact_name": "林老闆",
+    "phone": "02-2634-5131",
+    "fax": "",
+    "address": "台北市內湖區民權東路六段280巷19弄5-7號"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C2098",
+    "name": "中國醫藥大學附設醫院台北分院",
+    "tax_id": "",
+    "contact_name": "王黎光",
+    "phone": "02-2791-9696",
+    "fax": "",
+    "address": "台北市內湖區內湖路二段360號"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C2110",
+    "name": "宏光藥局",
+    "tax_id": "24027401",
+    "contact_name": "盧文雄",
+    "phone": "02-2791-9068",
+    "fax": "",
+    "address": "台北市內湖區成功路二段221號"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C2125",
+    "name": "台北市私立美敦幼兒園",
+    "tax_id": "01026366",
+    "contact_name": "林園長",
+    "phone": "02-2627-0758",
+    "fax": "",
+    "address": "台北市內湖區內湖路一段601號"
+  },
+  {
+    "district": "內湖區",
+    "client_code": "C2269",
+    "name": "旻展文理補習班",
+    "tax_id": "38600588",
+    "contact_name": "吳先生",
+    "phone": "02-26315388",
+    "fax": "",
+    "address": "台北市內湖區東湖路43巷27號"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C389",
+    "name": "永展商品展示架 陳列規劃",
+    "tax_id": "24499464",
+    "contact_name": "簡義展",
+    "phone": "(02)23755716 / 0932-120509",
+    "fax": "(02)23891251",
+    "address": "台北市開封街二段57.59.61號"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C1466",
+    "name": "臺北市私立隆華文理補習班",
+    "tax_id": "",
+    "contact_name": "許主任",
+    "phone": "02-2339-2488",
+    "fax": "",
+    "address": "台北市萬華區西藏路239號2樓之1"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C1704",
+    "name": "瑞興商業銀行(萬華分行)",
+    "tax_id": "28417921",
+    "contact_name": "李大智",
+    "phone": "02-2257-5151*2323",
+    "fax": "02-2552-8735",
+    "address": "台北市萬華區西園路二段221號"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C1769",
+    "name": "台北市私立寧馨苑幼兒園",
+    "tax_id": "99356782",
+    "contact_name": "吳先生",
+    "phone": "02-2339-2488",
+    "fax": "",
+    "address": "台北市萬華區西藏路239號"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C1784",
+    "name": "格瑞特人力資源有限公司",
+    "tax_id": "50797761",
+    "contact_name": "林和蓁",
+    "phone": "02-2336-6691#888",
+    "fax": "",
+    "address": "台北市萬華區西園路1段200號6樓之3"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C1785",
+    "name": "格瑞特興業有限公司",
+    "tax_id": "89976756",
+    "contact_name": "林和蓁",
+    "phone": "02-2336-6691",
+    "fax": "02-2336-6587",
+    "address": "台北市萬華區西園路1段200號7樓、7F-3、7F-5、10F-2"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C2293",
+    "name": "苦行生化科技",
+    "tax_id": "45902258",
+    "contact_name": "張小姐",
+    "phone": "02-23368581",
+    "fax": "",
+    "address": "台北市萬華區西園路二段99.101號"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C2413",
+    "name": "萬澤內科診所",
+    "tax_id": "",
+    "contact_name": "施醫師",
+    "phone": "02-23397018",
+    "fax": "",
+    "address": "台北市萬華區萬大路425之1號2~4樓"
+  },
+  {
+    "district": "萬華區",
+    "client_code": "C2571",
+    "name": "陽光眼科",
+    "tax_id": "75964195",
+    "contact_name": "陳小姐",
+    "phone": "02-23716961",
+    "fax": "",
+    "address": "台北市萬華區貴陽街二段81號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C0036",
+    "name": "金興發生活百貨(城中店)",
+    "tax_id": "",
+    "contact_name": "李小姐",
+    "phone": "(02)23141900",
+    "fax": "",
+    "address": "台北市中正區重慶南路一段71號1-4樓"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C608",
+    "name": "六上實業股份有限公司",
+    "tax_id": "23039724",
+    "contact_name": "楊小姐",
+    "phone": "(02)23971100",
+    "fax": "(02)23973111",
+    "address": "台北市中正區林森南路4號7樓之1"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C208",
+    "name": "阿桂的店 拉麵",
+    "tax_id": "",
+    "contact_name": "黃明貴",
+    "phone": "(02)23713971",
+    "fax": "",
+    "address": "台北市重慶南路一段50號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C207",
+    "name": "信陽麵館",
+    "tax_id": "",
+    "contact_name": "黃傳興",
+    "phone": "(02)23713220",
+    "fax": "",
+    "address": "台北市懷寧街37號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C006",
+    "name": "富鴻電料有限公司",
+    "tax_id": "29073348",
+    "contact_name": "湯小姐",
+    "phone": "(02)23815178",
+    "fax": "(02)23116458",
+    "address": "台北市中華路一段14 . 16號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C0060",
+    "name": "寧波排骨大王",
+    "tax_id": "",
+    "contact_name": "老闆娘",
+    "phone": "(02)23972049",
+    "fax": "",
+    "address": "台北市寧波東街14號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C0100",
+    "name": "喬悅工程設計公司",
+    "tax_id": "",
+    "contact_name": "趙先生",
+    "phone": "0973-828988",
+    "fax": "(02)83691319",
+    "address": "台北市金門街12巷20號2樓"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1008",
+    "name": "大亞OA辦公家具",
+    "tax_id": "",
+    "contact_name": "張嘉峻",
+    "phone": "02-2301-4535",
+    "fax": "02-2305-0129",
+    "address": "台北市中正區重慶南路三段166號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C107",
+    "name": "晨光綜合廣告工程有限公司",
+    "tax_id": "86315964",
+    "contact_name": "王秀金",
+    "phone": "(02)23380199 / 0953-772098",
+    "fax": "(02)23383818",
+    "address": "台北市莒光路175號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1439",
+    "name": "臺北市私立凱德語文短期補習班",
+    "tax_id": "25624159",
+    "contact_name": "謝艾伶",
+    "phone": "02-2396-1880",
+    "fax": "",
+    "address": "台北市中正區羅斯福路二段68號6樓"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1505",
+    "name": "私立科學好好玩文理短期補習班",
+    "tax_id": "10386334",
+    "contact_name": "柯智珮",
+    "phone": "02-2391-8429",
+    "fax": "",
+    "address": "台北市中正區南昌路2段3號4F"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1506",
+    "name": "臺北市私立科智文理短期補習班",
+    "tax_id": "99642977",
+    "contact_name": "柯智珮",
+    "phone": "02-2391-8429",
+    "fax": "",
+    "address": "台北市中正區南昌路2段3號2F"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1507",
+    "name": "私立愛上科學文理短期補習班",
+    "tax_id": "10386340",
+    "contact_name": "柯智珮",
+    "phone": "02-2391-8429",
+    "fax": "",
+    "address": "台北市中正區南昌路2段3號4F"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1528",
+    "name": "遠東國際商業銀行忠孝分行",
+    "tax_id": "",
+    "contact_name": "魏先生",
+    "phone": "02-2327-8898",
+    "fax": "",
+    "address": "台北市中正區忠孝東路一段112號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1540",
+    "name": "小熊動動腦企業社",
+    "tax_id": "38580422",
+    "contact_name": "曾琇珠",
+    "phone": "02-2391-8768",
+    "fax": "",
+    "address": "台北市中正區羅斯福路2段68號3樓"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1666",
+    "name": "天勤法律事務所",
+    "tax_id": "25522054",
+    "contact_name": "林小姐",
+    "phone": "02-2395-7606",
+    "fax": "02-2395-7610",
+    "address": "台北市忠孝東路二段130號12樓之2"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1744",
+    "name": "台灣區金屬品冶製工業同業公會",
+    "tax_id": "03791007",
+    "contact_name": "賴明修",
+    "phone": "02-2311-5650",
+    "fax": "",
+    "address": "台北市漢口街一段77-1號3樓"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1844",
+    "name": "永大書局有限公司",
+    "tax_id": "36522974",
+    "contact_name": "洪小姐",
+    "phone": "02-2361-3171",
+    "fax": "",
+    "address": "台北市中正區重慶南路1段10號5樓之1"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1871",
+    "name": "公成興股份有限公司",
+    "tax_id": "12258779",
+    "contact_name": "賴年興",
+    "phone": "02-2322-3587",
+    "fax": "02-2351-1637",
+    "address": "台北市中正區紹興北街31巷6號8F-2"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1884",
+    "name": "和平藥局",
+    "tax_id": "18042283",
+    "contact_name": "店長",
+    "phone": "02-2375-5303",
+    "fax": "",
+    "address": "台北市中正區中華路二段43號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C1982",
+    "name": "台企大樓管理委員會",
+    "tax_id": "21100363",
+    "contact_name": "董靈委員",
+    "phone": "0936-622-968",
+    "fax": "",
+    "address": "台北市中正區重慶南路一段10號10F"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C2207",
+    "name": "九大牙醫診所",
+    "tax_id": "",
+    "contact_name": "",
+    "phone": "02-23935167",
+    "fax": "",
+    "address": "台北市中正區忠孝東路二段96號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C2230",
+    "name": "楊藥局",
+    "tax_id": "36541487",
+    "contact_name": "楊先生",
+    "phone": "2341-4449",
+    "fax": "",
+    "address": "台北市中正區臨沂街29巷18號"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C2296",
+    "name": "日盛證券忠孝分公司",
+    "tax_id": "86122967",
+    "contact_name": "",
+    "phone": "02-23117676",
+    "fax": "",
+    "address": "台北市中正區重慶南路一段10號11樓"
+  },
+  {
+    "district": "中正區",
+    "client_code": "C2323",
+    "name": "中春旅行社",
+    "tax_id": "22754087",
+    "contact_name": "關小姐",
+    "phone": "02-23415311",
+    "fax": "",
+    "address": "台北市中正區忠孝東路一段176號9樓"
+  },
+  {
+    "district": "南港區",
+    "client_code": "C784",
+    "name": "南港世紀廣場管理委員會",
+    "tax_id": "48833397",
+    "contact_name": "張幹事",
+    "phone": "0976-189-178 / 02-2788-6887",
+    "fax": "2788-6887",
+    "address": "台北市南港區重陽路198號"
+  },
+  {
+    "district": "南港區",
+    "client_code": "C1969",
+    "name": "私立欣苗幼兒園",
+    "tax_id": "04143389",
+    "contact_name": "園長",
+    "phone": "02-2782-3322",
+    "fax": "02-2783-5518",
+    "address": "台北市南港區研究院路二段12巷58弄9號"
+  },
+  {
+    "district": "南港區",
+    "client_code": "C1997",
+    "name": "台灣創價學會-玉成文化會館",
+    "tax_id": "",
+    "contact_name": "陳小姐",
+    "phone": "02-2782-8721",
+    "fax": "",
+    "address": "台北市南港區八德路4段768巷5號B1"
+  },
+  {
+    "district": "南港區",
+    "client_code": "C2328",
+    "name": "南港復健科診所",
+    "tax_id": "75955610",
+    "contact_name": "羅昌仁",
+    "phone": "02-26535856",
+    "fax": "",
+    "address": "台北市南港區南港路一段172號"
+  }
+]

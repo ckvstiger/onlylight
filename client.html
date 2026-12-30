@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>客戶線上報修系統｜一盞照明公司</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="promo-bar">
+    🛠️ 合作客戶專屬線上報修通道｜急件請直接聯繫業務負責人翁戰虎：
+    <a href="tel:0971711278" class="tabular">0971-711-278</a>（LINE：kmtiger）
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>一盞照明</span>
+        <span class="brand-sub">客戶線上報修</span>
+      </a>
+      <div class="nav-actions">
+        <a href="./index.html" class="btn btn-ghost btn-sm">返回官網</a>
+        <a href="./admin.html" class="btn btn-outline btn-sm">管理後台</a>
+        <button id="btn-logout" type="button" class="btn btn-primary btn-sm hidden">登出</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Login View -->
+  <section id="login-view" class="auth-wrap">
+    <div class="auth-card">
+      <div class="eyebrow">CLIENT REPAIR PORTAL</div>
+      <h1>合作客戶報修登入</h1>
+      <p class="auth-sub">請輸入貴公司的「客戶編號」登入（帳號與密碼皆為客戶編號，例如 C1381）。登入後僅顯示貴公司專屬報修進度。</p>
+
+      <div id="login-error" class="alert alert-error hidden"></div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="client-username">客戶帳號（客戶編號）</label>
+          <input id="client-username" class="input" type="text" placeholder="例如：C1381" autocomplete="username" required />
+        </div>
+        <div class="form-group">
+          <label for="client-password">密碼（客戶編號）</label>
+          <input id="client-password" class="input" type="password" placeholder="請輸入與客戶編號相同之密碼" autocomplete="current-password" required />
+        </div>
+
+        <div id="company-select-box" class="hidden" style="margin-bottom: 16px;">
+          <div class="alert alert-info">偵測到多間公司使用相同客戶編號，請選擇貴公司以確保報修資料獨立隔離：</div>
+          <div id="company-choices"></div>
+        </div>
+
+        <button id="login-submit" type="submit" class="btn btn-cta" style="width: 100%;">登入客戶報修系統 →</button>
+      </form>
+
+      <p class="form-hint" style="margin-top: 18px;">
+        忘記客戶編號或急需現場支援？請直接聯繫翁戰虎：手機 <span class="tabular">0971-711-278</span> ／ LINE：<span class="tabular">kmtiger</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Portal View -->
+  <main id="portal-view" class="portal-main hidden">
+    <div class="container">
+      <div id="mode-banner" class="mode-banner hidden">
+        <span id="mode-banner-text"></span>
+      </div>
+
+      <div class="portal-bar">
+        <div>
+          <div class="eyebrow">MY COMPANY REPAIRS</div>
+          <h1 class="portal-title" id="company-name">—</h1>
+          <div class="portal-meta" id="company-meta">—</div>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center;">
+          <span class="pill pill-accent" id="company-code-pill">—</span>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-refresh">重新整理進度</button>
+        </div>
+      </div>
+
+      <!-- KPI Summary -->
+      <div class="kpi-grid tabular">
+        <div class="kpi-card">
+          <div class="kpi-label">本公司報修總數</div>
+          <div class="kpi-num" id="stat-total">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">處理中 / 已派工</div>
+          <div class="kpi-num" id="stat-open" style="color: var(--status-dispatched-text);">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">已完工 / 結案</div>
+          <div class="kpi-num" id="stat-done" style="color: var(--green-600);">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">專屬服務窗口</div>
+          <div class="kpi-num" style="font-size: 1.05rem; margin-top: 10px;">翁戰虎 0971-711-278</div>
+        </div>
+      </div>
+
+      <div class="client-layout">
+        <!-- New Repair Request Form -->
+        <section class="card">
+          <span class="pill pill-accent" style="margin-bottom: 10px;">線上快速報修</span>
+          <h2 style="font-size: 1.18rem; color: var(--navy-900); margin-bottom: 6px;">新增燈具報修申請</h2>
+          <p class="form-hint" style="margin: 0 0 18px;">送出後系統立即建立專屬單號，由專人安排檢修並回報進度。</p>
+
+          <div id="repair-error" class="alert alert-error hidden"></div>
+
+          <form id="repair-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-contact">聯絡窗口 *</label>
+                <input id="f-contact" class="input" type="text" required />
+              </div>
+              <div class="form-group">
+                <label for="f-phone">聯絡電話 *</label>
+                <input id="f-phone" class="input" type="text" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="f-location">燈具安裝位置 *</label>
+              <input id="f-location" class="input" type="text" placeholder="例如：一樓門市櫃檯上方、2F會議室" required />
+            </div>
+
+            <div class="form-group">
+              <label for="f-model">燈具型號</label>
+              <select id="f-model" class="select"></select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-issue">異常類型 *</label>
+                <select id="f-issue" class="select"></select>
+              </div>
+              <div class="form-group">
+                <label for="f-qty">異常數量（盞）*</label>
+                <input id="f-qty" class="input tabular" type="number" min="1" max="999" value="1" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="f-time">方便檢修時段</label>
+              <input id="f-time" class="input" type="text" placeholder="例如：平日下午 14:00 - 17:00" />
+            </div>
+
+            <div class="form-group">
+              <label for="f-desc">異常狀況詳細說明 *</label>
+              <textarea id="f-desc" class="textarea" placeholder="請簡述故障現象（如閃爍頻率、是否完全不亮、發生時間等）" required></textarea>
+            </div>
+
+            <button id="repair-submit" type="submit" class="btn btn-cta" style="width: 100%;">送出報修申請 →</button>
+          </form>
+        </section>
+
+        <!-- Company Repair History -->
+        <section>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; flex-wrap: wrap;">
+            <h2 style="font-size: 1.18rem; color: var(--navy-900);">本公司報修進度查詢</h2>
+            <select id="status-filter" class="select" style="width: auto; min-width: 140px;">
+              <option value="">全部狀態</option>
+              <option value="待處理">待處理</option>
+              <option value="已派工">已派工</option>
+              <option value="處理中">處理中</option>
+              <option value="已完工">已完工</option>
+              <option value="已結案">已結案</option>
+            </select>
+          </div>
+
+          <div id="repair-list" class="ticket-list"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="./assets/clients-data.js"></script>
+  <script src="./assets/app.js"></script>
+  <script>
+    let currentClient = null;
+    let cachedRepairs = [];
+
+    const loginView = document.getElementById("login-view");
+    const portalView = document.getElementById("portal-view");
+    const btnLogout = document.getElementById("btn-logout");
+    const loginError = document.getElementById("login-error");
+    const companySelectBox = document.getElementById("company-select-box");
+    const companyChoices = document.getElementById("company-choices");
+
+    async function loadFormOptions() {
+      const summary = await OneLight.api("./api/public/summary");
+      const modelSel = document.getElementById("f-model");
+      const issueSel = document.getElementById("f-issue");
+      modelSel.innerHTML = summary.product_models
+        .map((m) => `<option value="${OneLight.escapeHtml(m)}">${OneLight.escapeHtml(m)}</option>`)
+        .join("");
+      issueSel.innerHTML = summary.issue_types
+        .map((i) => `<option value="${OneLight.escapeHtml(i)}">${OneLight.escapeHtml(i)}</option>`)
+        .join("");
+    }
+
+    async function showModeNotice() {
+      const mode = await OneLight.getMode();
+      const banner = document.getElementById("mode-banner");
+      const text = document.getElementById("mode-banner-text");
+      if (mode === "static") {
+        text.textContent = "目前運行於 GitHub Pages 靜態展示模式（報修資料儲存於本機瀏覽器，與同一瀏覽器內的管理後台即時連動；急件可同步通知 LINE：kmtiger）。";
+        banner.classList.remove("hidden");
+      } else {
+        banner.classList.add("hidden");
+      }
+    }
+
+    function showPortal(client) {
+      currentClient = client;
+      loginView.classList.add("hidden");
+      portalView.classList.remove("hidden");
+      btnLogout.classList.remove("hidden");
+
+      document.getElementById("company-name").textContent = client.name;
+      document.getElementById("company-code-pill").textContent = `客戶編號 ${client.client_code}`;
+      const metaParts = [client.district, client.address].filter(Boolean);
+      document.getElementById("company-meta").textContent = metaParts.join("｜") || "台北市合作客戶";
+
+      document.getElementById("f-contact").value = client.contact_name || "";
+      document.getElementById("f-phone").value = client.phone || "";
+
+      showModeNotice();
+      loadRepairs();
+    }
+
+    function showLogin() {
+      currentClient = null;
+      portalView.classList.add("hidden");
+      btnLogout.classList.add("hidden");
+      loginView.classList.remove("hidden");
+      companySelectBox.classList.add("hidden");
+    }
+
+    async function checkSession() {
+      try {
+        await loadFormOptions();
+        const res = await OneLight.api("./api/auth/client/me");
+        if (res.authenticated && res.client) {
+          showPortal(res.client);
+        } else {
+          showLogin();
+        }
+      } catch {
+        showLogin();
+      }
+    }
+
+    async function doClientLogin(clientId = null) {
+      loginError.classList.add("hidden");
+      const username = document.getElementById("client-username").value.trim();
+      const password = document.getElementById("client-password").value.trim();
+      const payload = { username, password };
+      if (clientId !== null) payload.client_id = clientId;
+
+      try {
+        const res = await OneLight.api("./api/auth/client/login", {
+          method: "POST",
+          body: payload,
+        });
+        if (res.needs_selection && Array.isArray(res.companies)) {
+          companySelectBox.classList.remove("hidden");
+          companyChoices.innerHTML = res.companies
+            .map(
+              (c) => `
+              <button type="button" class="company-choice" data-id="${c.id}">
+                <div style="font-weight: 700; color: var(--navy-900);">${OneLight.escapeHtml(c.name)}</div>
+                <div class="form-hint">${OneLight.escapeHtml(c.district)}｜${OneLight.escapeHtml(c.address || "")}</div>
+              </button>`
+            )
+            .join("");
+          companyChoices.querySelectorAll(".company-choice").forEach((btn) => {
+            btn.addEventListener("click", () => doClientLogin(Number(btn.dataset.id)));
+          });
+          return;
+        }
+        companySelectBox.classList.add("hidden");
+        OneLight.showToast(`歡迎登入，${res.client.name}`);
+        showPortal(res.client);
+      } catch (err) {
+        loginError.textContent = err.message;
+        loginError.classList.remove("hidden");
+      }
+    }
+
+    document.getElementById("login-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      doClientLogin();
+    });
+
+    btnLogout.addEventListener("click", async () => {
+      await OneLight.api("./api/auth/client/logout", { method: "POST" });
+      document.getElementById("client-password").value = "";
+      OneLight.showToast("已安全登出");
+      showLogin();
+    });
+
+    async function loadRepairs() {
+      try {
+        const data = await OneLight.api("./api/client/repairs");
+        cachedRepairs = data.repairs || [];
+        document.getElementById("stat-total").textContent = data.stats.total;
+        document.getElementById("stat-open").textContent = data.stats.open;
+        document.getElementById("stat-done").textContent = data.stats.completed;
+        renderRepairs();
+      } catch (err) {
+        if (err.status === 401) {
+          showLogin();
+        } else {
+          OneLight.showToast(err.message);
+        }
+      }
+    }
+
+    function renderRepairs() {
+      const filterStatus = document.getElementById("status-filter").value;
+      const list = filterStatus
+        ? cachedRepairs.filter((r) => r.status === filterStatus)
+        : cachedRepairs;
+
+      const container = document.getElementById("repair-list");
+      if (!list.length) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div style="font-weight: 700; color: var(--navy-900); margin-bottom: 6px;">目前尚無符合條件的報修紀錄</div>
+            <div>若燈具有閃爍、不亮或亮度異常情形，可由左側表單立即送出報修申請。</div>
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = list
+        .map((r) => {
+          const logsHtml = (r.logs || [])
+            .map(
+              (log) => `
+              <div class="timeline-item">
+                <div><strong>${OneLight.escapeHtml(log.status_to)}</strong> — ${OneLight.escapeHtml(log.note)}</div>
+                <div class="timeline-time tabular">${OneLight.formatDateTime(log.created_at)}｜${OneLight.escapeHtml(log.actor_name)}</div>
+              </div>`
+            )
+            .join("");
+
+          const replyBox =
+            r.admin_note || r.scheduled_date
+              ? `
+              <div class="admin-reply">
+                <div style="font-weight: 700; color: var(--navy-900); margin-bottom: 4px;">一盞照明專員回覆</div>
+                ${r.scheduled_date ? `<div>預約檢修時間：<strong class="tabular">${OneLight.escapeHtml(r.scheduled_date)}</strong></div>` : ""}
+                ${r.admin_note ? `<div style="margin-top: 2px;">${OneLight.escapeHtml(r.admin_note)}</div>` : ""}
+              </div>`
+              : "";
+
+          return `
+            <article class="ticket-card">
+              <div class="ticket-head">
+                <div>
+                  <div class="ticket-no tabular">${OneLight.escapeHtml(r.ticket_no)}</div>
+                  <div class="ticket-sub tabular">建立時間：${OneLight.formatDateTime(r.created_at)}｜最後更新：${OneLight.formatDateTime(r.updated_at)}</div>
+                </div>
+                ${OneLight.statusBadge(r.status)}
+              </div>
+
+              <div class="ticket-meta">
+                <div>
+                  <span class="meta-k">安裝位置</span>
+                  <span class="meta-v">${OneLight.escapeHtml(r.install_location)}</span>
+                </div>
+                <div>
+                  <span class="meta-k">異常類型 / 數量</span>
+                  <span class="meta-v">${OneLight.escapeHtml(r.issue_type)}（${r.quantity} 盞）</span>
+                </div>
+                <div>
+                  <span class="meta-k">聯絡窗口</span>
+                  <span class="meta-v">${OneLight.escapeHtml(r.contact_name)} / <span class="tabular">${OneLight.escapeHtml(r.contact_phone)}</span></span>
+                </div>
+              </div>
+
+              <div style="font-size: 0.9rem; color: var(--text-secondary);">
+                <div><strong>燈具型號：</strong>${OneLight.escapeHtml(r.product_model)}</div>
+                <div style="margin-top: 4px;"><strong>狀況說明：</strong>${OneLight.escapeHtml(r.description)}</div>
+                ${r.preferred_time ? `<div style="margin-top: 4px;"><strong>希望時段：</strong>${OneLight.escapeHtml(r.preferred_time)}</div>` : ""}
+              </div>
+
+              ${replyBox}
+
+              ${logsHtml ? `<div class="timeline">${logsHtml}</div>` : ""}
+            </article>`;
+        })
+        .join("");
+    }
+
+    document.getElementById("status-filter").addEventListener("change", renderRepairs);
+    document.getElementById("btn-refresh").addEventListener("click", () => {
+      loadRepairs();
+      OneLight.showToast("已更新最新報修進度");
+    });
+
+    document.getElementById("repair-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const errEl = document.getElementById("repair-error");
+      errEl.classList.add("hidden");
+      const btn = document.getElementById("repair-submit");
+      btn.disabled = true;
+
+      try {
+        const payload = {
+          contact_name: document.getElementById("f-contact").value.trim(),
+          contact_phone: document.getElementById("f-phone").value.trim(),
+          install_location: document.getElementById("f-location").value.trim(),
+          product_model: document.getElementById("f-model").value,
+          issue_type: document.getElementById("f-issue").value,
+          quantity: Number(document.getElementById("f-qty").value || 1),
+          preferred_time: document.getElementById("f-time").value.trim(),
+          description: document.getElementById("f-desc").value.trim(),
+        };
+        const res = await OneLight.api("./api/client/repairs", {
+          method: "POST",
+          body: payload,
+        });
+        document.getElementById("f-location").value = "";
+        document.getElementById("f-qty").value = "1";
+        document.getElementById("f-time").value = "";
+        document.getElementById("f-desc").value = "";
+        OneLight.showToast(`報修單已建立：${res.repair.ticket_no}`);
+        await loadRepairs();
+      } catch (err) {
+        errEl.textContent = err.message;
+        errEl.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+      }
+    });
+
+    checkSession();
+  </script>
+</body>
+</html>

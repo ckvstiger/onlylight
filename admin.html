@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>管理系統｜一盞照明公司</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>一盞照明</span>
+        <span class="brand-sub">管理系統</span>
+      </a>
+      <div class="nav-actions">
+        <a href="./index.html" class="btn btn-ghost btn-sm">返回官網</a>
+        <a href="./client.html" class="btn btn-outline btn-sm">客戶報修頁</a>
+        <button id="btn-logout" type="button" class="btn btn-primary btn-sm hidden">登出</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Admin Login View -->
+  <section id="login-view" class="auth-wrap">
+    <div class="auth-card">
+      <div class="eyebrow">ADMIN CONSOLE</div>
+      <h1>管理系統登入</h1>
+      <p class="auth-sub">一盞照明公司內部專用，可查詢並更新全台北合作客戶之報修工單進度與客戶名冊。</p>
+
+      <div id="login-error" class="alert alert-error hidden"></div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="admin-username">管理員帳號</label>
+          <input id="admin-username" class="input" type="text" placeholder="請輸入管理員帳號" autocomplete="username" required />
+        </div>
+        <div class="form-group">
+          <label for="admin-password">密碼</label>
+          <input id="admin-password" class="input" type="password" placeholder="請輸入密碼" autocomplete="current-password" required />
+        </div>
+        <button type="submit" class="btn btn-cta" style="width: 100%;">登入管理後台 →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Admin Dashboard View -->
+  <main id="admin-view" class="portal-main hidden">
+    <div class="container">
+      <div id="mode-banner" class="mode-banner hidden">
+        <span id="mode-banner-text"></span>
+        <div id="static-backup-actions" class="hidden" style="display: flex; gap: 8px; align-items: center;">
+          <button type="button" class="btn btn-outline btn-sm" id="btn-export-json">匯出工單備份</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-import-json">匯入備份</button>
+          <input type="file" id="import-json-input" accept="application/json" class="hidden" />
+        </div>
+      </div>
+
+      <div class="portal-bar">
+        <div>
+          <div class="eyebrow">OPERATIONS DASHBOARD</div>
+          <h1 class="portal-title">報修與台北客戶管理中心</h1>
+          <div class="portal-meta" id="admin-meta">歡迎回來</div>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn btn-outline btn-sm hidden" id="btn-sync-excel">同步 Excel 名冊</button>
+          <button type="button" class="btn btn-cta btn-sm" id="btn-open-create">+ 代客建立報修單</button>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid tabular">
+        <div class="kpi-card">
+          <div class="kpi-label">全部報修工單</div>
+          <div class="kpi-num" id="kpi-total">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">待處理</div>
+          <div class="kpi-num" id="kpi-pending" style="color: var(--status-pending-text);">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">已派工 / 處理中</div>
+          <div class="kpi-num" id="kpi-active" style="color: var(--status-dispatched-text);">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">台北合作客戶數</div>
+          <div class="kpi-num" id="kpi-clients">0</div>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="repairs">報修工單總覽</button>
+        <button type="button" class="tab-btn" data-tab="clients">台北客戶名冊</button>
+      </div>
+
+      <!-- Tab 1: Repairs -->
+      <section id="tab-repairs">
+        <div class="toolbar">
+          <input id="r-search" class="input" type="search" placeholder="搜尋單號、客戶編號、公司名、電話、位置..." />
+          <select id="r-status" class="select">
+            <option value="">全部狀態</option>
+            <option value="待處理">待處理</option>
+            <option value="已派工">已派工</option>
+            <option value="處理中">處理中</option>
+            <option value="已完工">已完工</option>
+            <option value="已結案">已結案</option>
+          </select>
+          <select id="r-district" class="select">
+            <option value="">全部行政區</option>
+          </select>
+          <button type="button" class="btn btn-ghost btn-sm hidden" id="btn-clear-client-filter">清除單一客戶篩選 ✕</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>報修單號</th>
+                <th>客戶資訊</th>
+                <th>報修內容</th>
+                <th>聯絡窗口</th>
+                <th>預約時間 / 回覆</th>
+                <th>狀態</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="repairs-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tab 2: Clients -->
+      <section id="tab-clients" class="hidden">
+        <div class="toolbar">
+          <input id="c-search" class="input" type="search" placeholder="搜尋客戶編號、公司名稱、統編、聯絡人、地址..." />
+          <select id="c-district" class="select">
+            <option value="">全部行政區</option>
+          </select>
+          <span class="form-hint tabular" id="c-count-label"></span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>客戶編號</th>
+                <th>地區</th>
+                <th>客戶名稱</th>
+                <th>聯絡窗口 / 電話</th>
+                <th>公司地址</th>
+                <th>報修紀錄</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="clients-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modal: Edit Repair Ticket -->
+  <div id="edit-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="edit-modal-title" style="font-size: 1.2rem; color: var(--navy-900);">處理報修工單</h2>
+          <div id="edit-modal-sub" class="form-hint tabular"></div>
+        </div>
+        <button type="button" class="modal-close" data-close="edit-modal" aria-label="關閉">×</button>
+      </div>
+
+      <div id="edit-ticket-info" class="card card-subtle" style="padding: 16px; margin-bottom: 18px; font-size: 0.88rem;"></div>
+
+      <form id="edit-form">
+        <input type="hidden" id="edit-id" />
+        <div class="form-row">
+          <div class="form-group">
+            <label for="edit-status">報修狀態</label>
+            <select id="edit-status" class="select">
+              <option value="待處理">待處理</option>
+              <option value="已派工">已派工</option>
+              <option value="處理中">處理中</option>
+              <option value="已完工">已完工</option>
+              <option value="已結案">已結案</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="edit-scheduled">預約檢修時間</label>
+            <input id="edit-scheduled" class="input" type="text" placeholder="例如：2027-01-05 14:30" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-note">處理進度回覆（客戶端可見）</label>
+          <textarea id="edit-note" class="textarea" placeholder="輸入派工說明、現場檢修結果或更換零件資訊..."></textarea>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; gap: 10px;">
+          <button type="button" class="btn btn-outline" data-close="edit-modal">取消</button>
+          <button type="submit" class="btn btn-cta">儲存更新</button>
+        </div>
+      </form>
+
+      <div style="margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border);">
+        <div style="font-size: 0.85rem; font-weight: 700; color: var(--navy-900); margin-bottom: 8px;">處理歷程</div>
+        <div id="edit-timeline" class="timeline" style="margin-top: 0;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Create Repair On Behalf Of Client -->
+  <div id="create-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="create-modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="create-modal-title" style="font-size: 1.2rem; color: var(--navy-900);">代客建立報修單</h2>
+          <div class="form-hint">適用於客戶透過電話或 LINE（kmtiger）聯繫報修時建檔</div>
+        </div>
+        <button type="button" class="modal-close" data-close="create-modal" aria-label="關閉">×</button>
+      </div>
+
+      <div id="create-error" class="alert alert-error hidden"></div>
+
+      <form id="create-form">
+        <div class="form-group">
+          <label for="nc-client-search">搜尋並選擇客戶 *</label>
+          <input id="nc-client-search" class="input" type="text" placeholder="輸入客戶編號或公司名稱快速篩選..." style="margin-bottom: 8px;" />
+          <select id="nc-client-id" class="select" required></select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nc-contact">聯絡窗口 *</label>
+            <input id="nc-contact" class="input" type="text" required />
+          </div>
+          <div class="form-group">
+            <label for="nc-phone">聯絡電話 *</label>
+            <input id="nc-phone" class="input" type="text" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="nc-location">安裝位置 *</label>
+          <input id="nc-location" class="input" type="text" placeholder="例如：一樓接待區、教室 B" required />
+        </div>
+
+        <div class="form-group">
+          <label for="nc-model">燈具型號</label>
+          <select id="nc-model" class="select"></select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nc-issue">異常類型</label>
+            <select id="nc-issue" class="select"></select>
+          </div>
+          <div class="form-group">
+            <label for="nc-qty">數量（盞）</label>
+            <input id="nc-qty" class="input tabular" type="number" min="1" max="999" value="1" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="nc-time">希望檢修時段</label>
+          <input id="nc-time" class="input" type="text" placeholder="例如：平日下午" />
+        </div>
+
+        <div class="form-group">
+          <label for="nc-desc">異常描述 *</label>
+          <textarea id="nc-desc" class="textarea" required></textarea>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; gap: 10px;">
+          <button type="button" class="btn btn-outline" data-close="create-modal">取消</button>
+          <button type="submit" class="btn btn-cta">建立報修單</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./assets/clients-data.js"></script>
+  <script src="./assets/app.js"></script>
+  <script>
+    const loginView = document.getElementById("login-view");
+    const adminView = document.getElementById("admin-view");
+    const btnLogout = document.getElementById("btn-logout");
+    const loginError = document.getElementById("login-error");
+
+    let allClients = [];
+    let currentRepairs = [];
+    let activeClientIdFilter = null;
+    let overviewMeta = null;
+
+    function openModal(id) {
+      document.getElementById(id).classList.add("open");
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+    document.querySelectorAll("[data-close]").forEach((btn) => {
+      btn.addEventListener("click", () => closeModal(btn.dataset.close));
+    });
+    document.querySelectorAll(".modal-backdrop").forEach((bd) => {
+      bd.addEventListener("click", (e) => {
+        if (e.target === bd) bd.classList.remove("open");
+      });
+    });
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const tab = btn.dataset.tab;
+        document.getElementById("tab-repairs").classList.toggle("hidden", tab !== "repairs");
+        document.getElementById("tab-clients").classList.toggle("hidden", tab !== "clients");
+      });
+    });
+
+    async function configureModeUI() {
+      const mode = await OneLight.getMode();
+      const banner = document.getElementById("mode-banner");
+      const text = document.getElementById("mode-banner-text");
+      const backupActions = document.getElementById("static-backup-actions");
+      const syncBtn = document.getElementById("btn-sync-excel");
+      if (mode === "static") {
+        text.textContent = "目前運行於 GitHub Pages 靜態模式（資料儲存在瀏覽器本機，可隨時使用右側按鈕匯出／匯入 JSON 備份）。";
+        banner.classList.remove("hidden");
+        backupActions.classList.remove("hidden");
+        syncBtn.classList.add("hidden");
+      } else {
+        banner.classList.add("hidden");
+        backupActions.classList.add("hidden");
+        syncBtn.classList.remove("hidden");
+      }
+    }
+
+    async function checkAdminSession() {
+      try {
+        const res = await OneLight.api("./api/auth/admin/me");
+        if (res.authenticated) {
+          await showDashboard(res);
+        } else {
+          showLogin();
+        }
+      } catch {
+        showLogin();
+      }
+    }
+
+    function showLogin() {
+      adminView.classList.add("hidden");
+      btnLogout.classList.add("hidden");
+      loginView.classList.remove("hidden");
+    }
+
+    async function showDashboard(user) {
+      loginView.classList.add("hidden");
+      adminView.classList.remove("hidden");
+      btnLogout.classList.remove("hidden");
+      document.getElementById("admin-meta").textContent = `登入帳號：${user.username}｜${user.display_name}`;
+      await configureModeUI();
+      await Promise.all([loadOverview(), loadClients(), loadRepairs()]);
+    }
+
+    document.getElementById("login-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      loginError.classList.add("hidden");
+      try {
+        const res = await OneLight.api("./api/auth/admin/login", {
+          method: "POST",
+          body: {
+            username: document.getElementById("admin-username").value.trim(),
+            password: document.getElementById("admin-password").value,
+          },
+        });
+        OneLight.showToast("已登入管理系統");
+        await showDashboard(res);
+      } catch (err) {
+        loginError.textContent = err.message;
+        loginError.classList.remove("hidden");
+      }
+    });
+
+    btnLogout.addEventListener("click", async () => {
+      await OneLight.api("./api/auth/admin/logout", { method: "POST" });
+      document.getElementById("admin-password").value = "";
+      OneLight.showToast("已登出管理系統");
+      showLogin();
+    });
+
+    document.getElementById("btn-export-json").addEventListener("click", () => {
+      OneLight.exportLocalBackup();
+    });
+    document.getElementById("btn-import-json").addEventListener("click", () => {
+      document.getElementById("import-json-input").click();
+    });
+    document.getElementById("import-json-input").addEventListener("change", async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        const count = OneLight.importLocalBackup(text);
+        OneLight.showToast(`已成功匯入 ${count} 筆報修工單`);
+        await Promise.all([loadOverview(), loadRepairs(), loadClients()]);
+      } catch (err) {
+        OneLight.showToast(`匯入失敗：${err.message}`);
+      } finally {
+        e.target.value = "";
+      }
+    });
+
+    async function loadOverview() {
+      overviewMeta = await OneLight.api("./api/admin/overview");
+      document.getElementById("kpi-total").textContent = overviewMeta.total_repairs;
+      document.getElementById("kpi-pending").textContent = overviewMeta.pending;
+      document.getElementById("kpi-active").textContent = overviewMeta.active;
+      document.getElementById("kpi-clients").textContent = overviewMeta.total_clients;
+
+      const distOpts =
+        `<option value="">全部行政區</option>` +
+        overviewMeta.districts
+          .map((d) => `<option value="${OneLight.escapeHtml(d.district)}">${OneLight.escapeHtml(d.district)}（${d.client_count}）</option>`)
+          .join("");
+
+      const rDist = document.getElementById("r-district");
+      const cDist = document.getElementById("c-district");
+      const prevR = rDist.value;
+      const prevC = cDist.value;
+      rDist.innerHTML = distOpts;
+      cDist.innerHTML = distOpts;
+      rDist.value = prevR;
+      cDist.value = prevC;
+
+      document.getElementById("nc-model").innerHTML = overviewMeta.product_models
+        .map((m) => `<option value="${OneLight.escapeHtml(m)}">${OneLight.escapeHtml(m)}</option>`)
+        .join("");
+      document.getElementById("nc-issue").innerHTML = overviewMeta.issue_types
+        .map((i) => `<option value="${OneLight.escapeHtml(i)}">${OneLight.escapeHtml(i)}</option>`)
+        .join("");
+    }
+
+    async function loadRepairs() {
+      const params = new URLSearchParams();
+      const q = document.getElementById("r-search").value.trim();
+      const st = document.getElementById("r-status").value;
+      const dist = document.getElementById("r-district").value;
+      if (q) params.set("q", q);
+      if (st) params.set("status", st);
+      if (dist) params.set("district", dist);
+      if (activeClientIdFilter !== null) params.set("client_id", String(activeClientIdFilter));
+
+      const data = await OneLight.api(`./api/admin/repairs?${params.toString()}`);
+      currentRepairs = data.repairs || [];
+      renderRepairsTable();
+    }
+
+    function renderRepairsTable() {
+      const tbody = document.getElementById("repairs-tbody");
+      if (!currentRepairs.length) {
+        tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding: 36px; color: var(--text-muted);">查無符合條件的報修工單</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = currentRepairs
+        .map(
+          (r) => `
+          <tr>
+            <td class="tabular" style="white-space: nowrap;">
+              <div style="font-weight: 700; color: var(--navy-900);">${OneLight.escapeHtml(r.ticket_no)}</div>
+              <div class="form-hint">${OneLight.formatDateTime(r.created_at)}</div>
+            </td>
+            <td>
+              <div style="font-weight: 700; color: var(--navy-900);">${OneLight.escapeHtml(r.client_name)}</div>
+              <div class="form-hint tabular">${OneLight.escapeHtml(r.client_code)}｜${OneLight.escapeHtml(r.client_district)}</div>
+            </td>
+            <td style="min-width: 220px;">
+              <div><strong>${OneLight.escapeHtml(r.issue_type)}</strong>（${r.quantity} 盞）</div>
+              <div class="form-hint">位置：${OneLight.escapeHtml(r.install_location)}</div>
+              <div style="font-size: 0.84rem; color: var(--text-secondary); margin-top: 3px;">${OneLight.escapeHtml(r.description)}</div>
+            </td>
+            <td style="white-space: nowrap;">
+              <div>${OneLight.escapeHtml(r.contact_name)}</div>
+              <div class="form-hint tabular">${OneLight.escapeHtml(r.contact_phone)}</div>
+            </td>
+            <td style="min-width: 170px;">
+              ${r.scheduled_date ? `<div class="tabular" style="font-weight: 600;">${OneLight.escapeHtml(r.scheduled_date)}</div>` : `<div class="form-hint">尚未排程</div>`}
+              ${r.admin_note ? `<div class="form-hint" style="margin-top:2px;">${OneLight.escapeHtml(r.admin_note)}</div>` : ""}
+            </td>
+            <td>${OneLight.statusBadge(r.status)}</td>
+            <td style="white-space: nowrap;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="openEditModal(${r.id})">處理 / 更新</button>
+            </td>
+          </tr>`
+        )
+        .join("");
+    }
+
+    function openEditModal(repairId) {
+      const r = currentRepairs.find((item) => item.id === repairId);
+      if (!r) return;
+      document.getElementById("edit-id").value = r.id;
+      document.getElementById("edit-modal-title").textContent = `工單 ${r.ticket_no}`;
+      document.getElementById("edit-modal-sub").textContent = `${r.client_code}｜${r.client_name}（${r.client_district}）`;
+      document.getElementById("edit-status").value = r.status;
+      document.getElementById("edit-scheduled").value = r.scheduled_date || "";
+      document.getElementById("edit-note").value = r.admin_note || "";
+
+      document.getElementById("edit-ticket-info").innerHTML = `
+        <div><strong>公司地址：</strong>${OneLight.escapeHtml(r.client_address || "—")}</div>
+        <div><strong>安裝位置：</strong>${OneLight.escapeHtml(r.install_location)}</div>
+        <div><strong>燈具型號：</strong>${OneLight.escapeHtml(r.product_model)}（${r.quantity} 盞）</div>
+        <div><strong>異常類型：</strong>${OneLight.escapeHtml(r.issue_type)}</div>
+        <div><strong>客戶說明：</strong>${OneLight.escapeHtml(r.description)}</div>
+        <div><strong>聯絡窗口：</strong>${OneLight.escapeHtml(r.contact_name)} / <span class="tabular">${OneLight.escapeHtml(r.contact_phone)}</span>${r.preferred_time ? `｜希望時段：${OneLight.escapeHtml(r.preferred_time)}` : ""}</div>
+      `;
+
+      document.getElementById("edit-timeline").innerHTML = (r.logs || [])
+        .map(
+          (log) => `
+          <div class="timeline-item">
+            <div><strong>${OneLight.escapeHtml(log.status_to)}</strong> — ${OneLight.escapeHtml(log.note)}</div>
+            <div class="timeline-time tabular">${OneLight.formatDateTime(log.created_at)}｜${OneLight.escapeHtml(log.actor_name)}</div>
+          </div>`
+        )
+        .join("");
+
+      openModal("edit-modal");
+    }
+    window.openEditModal = openEditModal;
+
+    document.getElementById("edit-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const id = Number(document.getElementById("edit-id").value);
+      try {
+        await OneLight.api(`./api/admin/repairs/${id}`, {
+          method: "PATCH",
+          body: {
+            status: document.getElementById("edit-status").value,
+            scheduled_date: document.getElementById("edit-scheduled").value.trim(),
+            admin_note: document.getElementById("edit-note").value.trim(),
+          },
+        });
+        closeModal("edit-modal");
+        OneLight.showToast("已更新報修狀態與回覆");
+        await Promise.all([loadOverview(), loadRepairs(), loadClients()]);
+      } catch (err) {
+        OneLight.showToast(err.message);
+      }
+    });
+
+    async function loadClients() {
+      const params = new URLSearchParams();
+      const q = document.getElementById("c-search").value.trim();
+      const dist = document.getElementById("c-district").value;
+      if (q) params.set("q", q);
+      if (dist) params.set("district", dist);
+
+      const data = await OneLight.api(`./api/admin/clients?${params.toString()}`);
+      const list = data.clients || [];
+      if (!q && !dist) {
+        allClients = list;
+        populateClientDropdown("");
+      }
+      document.getElementById("c-count-label").textContent = `顯示 ${list.length} 家客戶`;
+      renderClientsTable(list);
+    }
+
+    function renderClientsTable(list) {
+      const tbody = document.getElementById("clients-tbody");
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding: 36px; color: var(--text-muted);">查無符合條件的客戶資料</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = list
+        .map(
+          (c) => `
+          <tr>
+            <td class="tabular" style="font-weight: 700; color: var(--navy-900); white-space: nowrap;">${OneLight.escapeHtml(c.client_code)}</td>
+            <td style="white-space: nowrap;">${OneLight.escapeHtml(c.district)}</td>
+            <td>
+              <div style="font-weight: 700; color: var(--navy-900);">${OneLight.escapeHtml(c.name)}</div>
+              ${c.tax_id ? `<div class="form-hint tabular">統編：${OneLight.escapeHtml(c.tax_id)}</div>` : ""}
+            </td>
+            <td style="white-space: nowrap;">
+              <div>${OneLight.escapeHtml(c.contact_name || "—")}</div>
+              <div class="form-hint tabular">${OneLight.escapeHtml(c.phone || "—")}</div>
+            </td>
+            <td style="min-width: 210px; font-size: 0.85rem; color: var(--text-secondary);">${OneLight.escapeHtml(c.address || "—")}</td>
+            <td class="tabular" style="white-space: nowrap;">
+              ${c.open_repair_count > 0 ? `<span class="badge badge-待處理">${c.open_repair_count} 件進行中</span>` : `<span class="form-hint">共 ${c.repair_count} 件</span>`}
+            </td>
+            <td style="white-space: nowrap;">
+              <div style="display: flex; gap: 6px;">
+                <button type="button" class="btn btn-outline btn-sm" onclick="filterRepairsByClient(${c.id}, '${OneLight.escapeHtml(c.name).replace(/'/g, "\\'")}')">看報修</button>
+                <button type="button" class="btn btn-ghost btn-sm" onclick="openCreateForClient(${c.id})">建單</button>
+              </div>
+            </td>
+          </tr>`
+        )
+        .join("");
+    }
+
+    function filterRepairsByClient(clientId, clientName) {
+      activeClientIdFilter = clientId;
+      const clearBtn = document.getElementById("btn-clear-client-filter");
+      clearBtn.textContent = `目前篩選：${clientName} ✕`;
+      clearBtn.classList.remove("hidden");
+      document.querySelector('.tab-btn[data-tab="repairs"]').click();
+      loadRepairs();
+    }
+    window.filterRepairsByClient = filterRepairsByClient;
+
+    document.getElementById("btn-clear-client-filter").addEventListener("click", () => {
+      activeClientIdFilter = null;
+      document.getElementById("btn-clear-client-filter").classList.add("hidden");
+      loadRepairs();
+    });
+
+    function populateClientDropdown(keyword = "", selectedId = null) {
+      const kw = keyword.trim().toLowerCase();
+      const filtered = kw
+        ? allClients.filter(
+            (c) =>
+              c.client_code.toLowerCase().includes(kw) ||
+              c.name.toLowerCase().includes(kw) ||
+              c.district.toLowerCase().includes(kw)
+          )
+        : allClients;
+      const sel = document.getElementById("nc-client-id");
+      sel.innerHTML = filtered
+        .slice(0, 80)
+        .map(
+          (c) =>
+            `<option value="${c.id}">${OneLight.escapeHtml(c.client_code)} — ${OneLight.escapeHtml(c.name)}（${OneLight.escapeHtml(c.district)}）</option>`
+        )
+        .join("");
+      if (selectedId) sel.value = String(selectedId);
+      syncSelectedClientContact();
+    }
+
+    function syncSelectedClientContact() {
+      const cid = Number(document.getElementById("nc-client-id").value);
+      const client = allClients.find((c) => c.id === cid);
+      if (client) {
+        document.getElementById("nc-contact").value = client.contact_name || "";
+        document.getElementById("nc-phone").value = client.phone || "";
+      }
+    }
+
+    document.getElementById("nc-client-search").addEventListener("input", (e) => {
+      populateClientDropdown(e.target.value);
+    });
+    document.getElementById("nc-client-id").addEventListener("change", syncSelectedClientContact);
+
+    document.getElementById("btn-open-create").addEventListener("click", () => {
+      document.getElementById("create-error").classList.add("hidden");
+      document.getElementById("nc-client-search").value = "";
+      populateClientDropdown("");
+      openModal("create-modal");
+    });
+
+    function openCreateForClient(clientId) {
+      document.getElementById("create-error").classList.add("hidden");
+      const c = allClients.find((item) => item.id === clientId);
+      document.getElementById("nc-client-search").value = c ? c.client_code : "";
+      populateClientDropdown(c ? c.client_code : "", clientId);
+      openModal("create-modal");
+    }
+    window.openCreateForClient = openCreateForClient;
+
+    document.getElementById("create-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const errEl = document.getElementById("create-error");
+      errEl.classList.add("hidden");
+      try {
+        const res = await OneLight.api("./api/admin/repairs", {
+          method: "POST",
+          body: {
+            client_id: Number(document.getElementById("nc-client-id").value),
+            contact_name: document.getElementById("nc-contact").value.trim(),
+            contact_phone: document.getElementById("nc-phone").value.trim(),
+            install_location: document.getElementById("nc-location").value.trim(),
+            product_model: document.getElementById("nc-model").value,
+            issue_type: document.getElementById("nc-issue").value,
+            quantity: Number(document.getElementById("nc-qty").value || 1),
+            preferred_time: document.getElementById("nc-time").value.trim(),
+            description: document.getElementById("nc-desc").value.trim(),
+          },
+        });
+        closeModal("create-modal");
+        document.getElementById("nc-location").value = "";
+        document.getElementById("nc-desc").value = "";
+        document.getElementById("nc-time").value = "";
+        OneLight.showToast(`已建立報修單：${res.repair.ticket_no}`);
+        await Promise.all([loadOverview(), loadRepairs(), loadClients()]);
+      } catch (err) {
+        errEl.textContent = err.message;
+        errEl.classList.remove("hidden");
+      }
+    });
+
+    document.getElementById("btn-sync-excel").addEventListener("click", async () => {
+      try {
+        const res = await OneLight.api("./api/admin/sync-excel", { method: "POST" });
+        OneLight.showToast(`名冊同步完成：共 ${res.stats.total} 筆（新增 ${res.stats.inserted}、更新 ${res.stats.updated}）`);
+        await Promise.all([loadOverview(), loadClients()]);
+      } catch (err) {
+        OneLight.showToast(err.message);
+      }
+    });
+
+    let rTimer = null;
+    document.getElementById("r-search").addEventListener("input", () => {
+      clearTimeout(rTimer);
+      rTimer = setTimeout(loadRepairs, 220);
+    });
+    document.getElementById("r-status").addEventListener("change", loadRepairs);
+    document.getElementById("r-district").addEventListener("change", loadRepairs);
+
+    let cTimer = null;
+    document.getElementById("c-search").addEventListener("input", () => {
+      clearTimeout(cTimer);
+      cTimer = setTimeout(loadClients, 220);
+    });
+    document.getElementById("c-district").addEventListener("change", loadClients);
+
+    checkAdminSession();
+  </script>
+</body>
+</html>
